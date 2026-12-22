@@ -5,8 +5,9 @@
     "vanguard": "vindicador",
     "liberators": "liberador",
     "wings": "inculpador",
-    "lantern": null,
-    "mara": "mara"
+    "lantern": "lantern",
+    "mara": "mara",
+    "scout": "mara"
   },
   "aliadosSinIdDeJuego": [
     "vigilor",
@@ -35,19 +36,22 @@
     "ogre": "rataogor",
     "seer": "vidente_gris",
     "engineer": {
-      "arte": null,
-      "reserva": "hoja del juego (src/art/foes.ts)",
-      "nota": "R06-A (ChatGPT, 21/12): mientras llegan orcos y grots se usa la hoja de reserva del juego, no los skaven"
+      "arte": "engineer",
+      "provisional": true,
+      "nombre": "Ingeniera de bobinas",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
     },
     "marshal": {
-      "arte": null,
-      "reserva": "hoja del juego (src/art/foes.ts)",
-      "nota": "R06-A (ChatGPT, 21/12): mientras llegan orcos y grots se usa la hoja de reserva del juego, no los skaven"
+      "arte": "marshal",
+      "provisional": true,
+      "nombre": "Mariscal del Hondo",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
     },
     "sapper": {
-      "arte": null,
-      "reserva": "hoja del juego (src/art/foes.ts)",
-      "nota": "R06-A (ChatGPT, 21/12): mientras llegan orcos y grots se usa la hoja de reserva del juego, no los skaven"
+      "arte": "sapper",
+      "provisional": true,
+      "nombre": "Zapador",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
     },
     "slinger": {
       "arte": "slinger",
@@ -76,12 +80,32 @@
       "sustituye": "senor_ceniza (G09), descartado por Ramon al elegir el diseño B"
     },
     "tusk": null,
-    "drummer": null,
+    "drummer": {
+      "arte": "drummer",
+      "provisional": true,
+      "nombre": "Tamborilero orco",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
+    },
     "giant": null,
-    "wisp": null,
-    "shade": null,
+    "wisp": {
+      "arte": "wisp",
+      "provisional": true,
+      "nombre": "Ascua",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
+    },
+    "shade": {
+      "arte": "shade",
+      "provisional": true,
+      "nombre": "Sombra",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
+    },
     "veil": null,
-    "bell": null,
+    "bell": {
+      "arte": "bell",
+      "provisional": true,
+      "nombre": "Campanero",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
+    },
     "quarry": null
   },
   "lugares": {
@@ -108,5 +132,8 @@
       "establos",
       "trofeos"
     ]
-  }
+  },
+  "aliadosProvisionales": [
+    "lantern"
+  ]
 }

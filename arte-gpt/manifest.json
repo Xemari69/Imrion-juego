@@ -9473,6 +9473,1839 @@
    "heightPx": 191,
    "calidad": "medio",
    "bytes": 23630
+  },
+  {
+   "id": "drummer",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Tamborilero orco",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 192,
+   "frameH": 192,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "file": "combate/unidades/medio/drummer.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 154026,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "drummer_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "file": "retratos/medio/drummer.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 8982,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "ridge_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "ridge",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "file": "combate/fondos/medio/ridge.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 105030,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "home_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "home",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "file": "combate/fondos/medio/home.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 98522,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "cumbres_y_hondo_mapa",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    0,
+    0,
+    1000,
+    1500
+   ],
+   "file": "mapa/cumbres_y_hondo.webp",
+   "widthPx": 832,
+   "heightPx": 1248,
+   "calidad": "medio",
+   "bytes": 223482,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "shade",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Sombra",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 192,
+   "frameH": 192,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "file": "combate/unidades/medio/shade.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 154236,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "shade_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "file": "retratos/medio/shade.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 6640,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "wisp",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Ascua",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 192,
+   "frameH": 192,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "file": "combate/unidades/medio/wisp.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 147896,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "wisp_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "file": "retratos/medio/wisp.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 10520,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "bell",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Campanero",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 192,
+   "frameH": 192,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "file": "combate/unidades/medio/bell.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 212046,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "bell_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "file": "retratos/medio/bell.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 8676,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "sapper",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Zapador",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 192,
+   "frameH": 192,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "file": "combate/unidades/medio/sapper.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 145736,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "sapper_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "file": "retratos/medio/sapper.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 8640,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "engineer",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Ingeniera de bobinas",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 192,
+   "frameH": 192,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "file": "combate/unidades/medio/engineer.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 172230,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "engineer_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "file": "retratos/medio/engineer.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 11208,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "lantern",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Guardián del Farol",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 192,
+   "frameH": 192,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "file": "combate/unidades/medio/lantern.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 155288,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "lantern_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "file": "retratos/medio/lantern.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 8170,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "bellTower_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "bellTower",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "file": "combate/fondos/medio/bellTower.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 86452,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "burrow_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "burrow",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "file": "combate/fondos/medio/burrow.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 91470,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "lab_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "lab",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "file": "combate/fondos/medio/lab.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 107794,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "forkDeep_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "forkDeep",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "file": "combate/fondos/medio/forkDeep.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 77052,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "marshal",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Mariscal del Hondo",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 192,
+   "frameH": 192,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "file": "combate/unidades/medio/marshal.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 171602,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
+  },
+  {
+   "id": "marshal_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "file": "retratos/medio/marshal.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 8694,
+   "origen": "Gemini",
+   "provisional": true,
+   "nota": "PROVISIONAL (Gemini, 22/12). Sustituir por el de ChatGPT."
   }
  ]
 }

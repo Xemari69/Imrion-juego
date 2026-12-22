@@ -1,4 +1,4 @@
-# Imrion · La sombra de los Reinos (H2.2 · mapa vertical)
+# Imrion · La sombra de los Reinos (H3 · Ejército)
 
 Versión jugable e instalable (PWA) del JRPG 2D original Imrion. Este repositorio solo contiene el juego compilado que sirve GitHub Pages.
 
