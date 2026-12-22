@@ -1,7 +1,7 @@
 // Service worker de Imrion. Generado en la compilación (vite.config.ts → pwa/sw.template.js).
 // Guarda en caché todos los archivos del juego para jugar sin conexión.
 // No toca la partida: esta vive en localStorage (imrion.save.A/B), fuera de la caché.
-const VERSION = '9dbb7ed4b40d';
+const VERSION = '306b3cb35555';
 const CACHE = 'imrion-' + VERSION;
 const FILES = [
   "./",
@@ -160,8 +160,8 @@ const FILES = [
   "./assets/filigrana-BnvaFoUR.png",
   "./assets/icono_tonico-DVTHkKhx.png",
   "./assets/iconos-BQ92Bgtv.webp",
-  "./assets/index-9m5Mt8Vn.css",
-  "./assets/index-JggUzqMK.js",
+  "./assets/index-BqLSlQrw.js",
+  "./assets/index-iYXsvyGg.css",
   "./assets/lugar_arco-CJefCwPF.png",
   "./assets/lugar_estandarte-CWzJBjGt.png",
   "./assets/lugar_fortin-CSFfcki1.png",
