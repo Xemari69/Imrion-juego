@@ -117,9 +117,39 @@
    "size": 100
   }
  ],
+ "puente": [
+  {
+   "arte": "imrion",
+   "x": 88,
+   "y": 465,
+   "size": 183,
+   "rotulo": "Imrion"
+  },
+  {
+   "arte": "vindicador",
+   "x": 267,
+   "y": 442,
+   "size": 168,
+   "contador": 5
+  },
+  {
+   "arte": "guard",
+   "x": 94,
+   "y": 221,
+   "size": 169,
+   "rotulo": "Guardia"
+  },
+  {
+   "arte": "cleaver",
+   "x": 266,
+   "y": 203,
+   "size": 169,
+   "rotulo": "Rezio Orruk"
+  }
+ ],
  "fortin_jefe": [
   {
-   "arte": "senor_ceniza",
+   "arte": "ox",
    "x": 180,
    "yZona": 0.56,
    "sizeZona": 0.49,

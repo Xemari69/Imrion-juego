@@ -1,0 +1,29 @@
+{
+  "honda": "combate/efectos/honda.webp",
+  "celda": 128,
+  "centro": [
+    64,
+    64
+  ],
+  "columnas": 4,
+  "piedra": "combate/efectos/piedra.png",
+  "ataque": {
+    "mano": [
+      60,
+      46
+    ],
+    "inicioMs": 160,
+    "sueltaMs": 520,
+    "vueltas": 1
+  },
+  "especial": {
+    "mano": [
+      66,
+      41
+    ],
+    "inicioMs": 280,
+    "sueltaMs": 680,
+    "vueltas": 2
+  },
+  "vueloDemoMs": 360
+}

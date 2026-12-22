@@ -1,0 +1,16 @@
+{
+  "ataque": {
+    "sueltaMs": 520,
+    "origen": [
+      157,
+      63
+    ]
+  },
+  "especial": {
+    "sueltaMs": 680,
+    "origen": [
+      146,
+      49
+    ]
+  }
+}

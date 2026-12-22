@@ -1,12 +1,12 @@
 {
-  "nota": "Tabla id de juego → id de arte. null = sin arte de ChatGPT; usar la reserva del juego. Decisión de Ramon 21/12: el valle lleva orcos y grots (pedidos a ChatGPT); los skaven se reservan para su campaña.",
+  "nota": "Tabla id de juego → id de arte. null = sin arte de ChatGPT; usar la reserva del juego. Decisión de Ramon 21/12: el valle lleva orcos y grots (entregados y aprobados el 22/12); los skaven se reservan para su campaña. mara es solo apoyo: no crea unidad ni contador.",
   "aliados": {
     "imrion": "imrion",
     "vanguard": "vindicador",
     "liberators": "liberador",
     "wings": "inculpador",
     "lantern": null,
-    "mara": null
+    "mara": "mara"
   },
   "aliadosSinIdDeJuego": [
     "vigilor",
@@ -18,7 +18,7 @@
       "arte": "whistler",
       "provisional": false,
       "nombre": "Pastor",
-      "origen": "ARTE-01 (ChatGPT, 22/12): diseños aprobados, animaciones pendientes de revisión de Ramon"
+      "origen": "ARTE-01 (ChatGPT): diseño y animaciones aprobados por Ramon el 22/12"
     },
     "piper": {
       "arte": null,
@@ -29,7 +29,7 @@
       "arte": "hopper",
       "provisional": false,
       "nombre": "Bestia saltadora",
-      "origen": "ARTE-01 (ChatGPT, 22/12): diseños aprobados, animaciones pendientes de revisión de Ramon"
+      "origen": "ARTE-01 (ChatGPT): diseño y animaciones aprobados por Ramon el 22/12"
     },
     "rat": "rata_clan",
     "ogre": "rataogor",
@@ -50,23 +50,30 @@
       "nota": "R06-A (ChatGPT, 21/12): mientras llegan orcos y grots se usa la hoja de reserva del juego, no los skaven"
     },
     "slinger": {
-      "arte": null,
-      "reserva": "hoja del juego (src/art/foes.ts)",
-      "nota": "R06-A (ChatGPT, 21/12): mientras llegan orcos y grots se usa la hoja de reserva del juego, no los skaven"
+      "arte": "slinger",
+      "provisional": false,
+      "nombre": "Hondero grot",
+      "origen": "ARTE-01 (ChatGPT): diseño y animaciones aprobados por Ramon el 22/12",
+      "capas": "combate/efectos/honda.json"
     },
     "guard": {
-      "arte": null,
-      "reserva": "hoja del juego (src/art/foes.ts)",
-      "nota": "R06-A (ChatGPT, 21/12): mientras llegan orcos y grots se usa la hoja de reserva del juego, no los skaven"
+      "arte": "guard",
+      "provisional": false,
+      "nombre": "Guardia del puente",
+      "origen": "ARTE-01 (ChatGPT): diseño y animaciones aprobados por Ramon el 22/12"
     },
     "cleaver": {
-      "arte": null,
-      "reserva": "hoja del juego (src/art/foes.ts)",
-      "nota": "R06-A (ChatGPT, 21/12): mientras llegan orcos y grots se usa la hoja de reserva del juego, no los skaven"
+      "arte": "cleaver",
+      "provisional": false,
+      "nombre": "Rezio Orruk",
+      "origen": "ARTE-01 (ChatGPT): diseño y animaciones aprobados por Ramon el 22/12"
     },
     "ox": {
-      "arte": "senor_ceniza",
-      "nota": "G09-Ceniza reordenado a 4×4 (22/12)"
+      "arte": "ox",
+      "provisional": false,
+      "nombre": "Señor de la ceniza",
+      "origen": "ARTE-01 (ChatGPT): diseño y animaciones aprobados por Ramon el 22/12",
+      "sustituye": "senor_ceniza (G09), descartado por Ramon al elegir el diseño B"
     },
     "tusk": null,
     "drummer": null,

@@ -1,7 +1,7 @@
 {
- "version": "2026-12-21",
- "estado": "borrador de ChatGPT, sin aprobar (09_RECURSOS_APROBADOS vacío)",
- "origen": "Drive 05_ARTE (G03–G08)",
+ "version": "2026-12-22",
+ "estado": "G03–G09 borrador de ChatGPT; ARTE-01 aprobado por Ramon el 22/12 (campo aprobado)",
+ "origen": "Drive 05_ARTE (G03–G09, ARTE-01)",
  "acuerdo": "Anclajes 0–1 desde la esquina superior izquierda. Hojas leídas por filas desde 0. Pasos de animación = [fotograma, ms de ese paso].",
  "calidades": {
   "hd": "celdas de 384 y fondos de 1080 de ancho",
@@ -24,7 +24,12 @@
   "amerratadora": "Amerratadora",
   "senor_ceniza": "Señor de la Ceniza",
   "whistler": "Pastor",
-  "hopper": "Bestia saltadora"
+  "hopper": "Bestia saltadora",
+  "guard": "Guardia del puente",
+  "cleaver": "Rezio Orruk",
+  "slinger": "Hondero grot",
+  "mara": "Mara",
+  "ox": "Señor de la ceniza"
  },
  "assets": [
   {
@@ -5715,7 +5720,8 @@
    "origen": "ARTE-01 F01",
    "frameW": 192,
    "frameH": 192,
-   "nota": "Hoja de ChatGPT (ARTE-01, F01-Animaciones.zip), copiada sin recomprimir. Sin versión hd.",
+   "aprobado": "Ramon, 22/12/2026",
+   "nota": "ChatGPT, ARTE-01 (F01-Animaciones-Aprobadas.zip), copiado sin recomprimir. Sin versión hd.",
    "file": "combate/unidades/medio/whistler.webp",
    "widthPx": 768,
    "heightPx": 768,
@@ -5911,12 +5917,1060 @@
    "origen": "ARTE-01 F01",
    "frameW": 192,
    "frameH": 192,
-   "nota": "Hoja de ChatGPT (ARTE-01, F01-Animaciones.zip), copiada sin recomprimir. Sin versión hd.",
+   "aprobado": "Ramon, 22/12/2026",
+   "nota": "ChatGPT, ARTE-01 (F01-Animaciones-Aprobadas.zip), copiado sin recomprimir. Sin versión hd.",
    "file": "combate/unidades/medio/hopper.webp",
    "widthPx": 768,
    "heightPx": 768,
    "calidad": "medio",
    "bytes": 171624
+  },
+  {
+   "id": "guard",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Guardia del puente",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "ARTE-01 Puente del Rey",
+   "frameW": 192,
+   "frameH": 192,
+   "aprobado": "Ramon, 22/12/2026",
+   "nota": "ChatGPT, ARTE-01 (Puente-Animaciones-Aprobadas.zip), copiado sin recomprimir. Sin versión hd.",
+   "file": "combate/unidades/medio/guard.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 176542
+  },
+  {
+   "id": "cleaver",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Rezio Orruk",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       200
+      ],
+      [
+       9,
+       200
+      ],
+      [
+       10,
+       280
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       8,
+       280
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "ARTE-01 Puente del Rey",
+   "frameW": 192,
+   "frameH": 192,
+   "aprobado": "Ramon, 22/12/2026",
+   "nota": "ChatGPT, ARTE-01 (Puente-Animaciones-Aprobadas.zip), copiado sin recomprimir. Sin versión hd.",
+   "file": "combate/unidades/medio/cleaver.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 209536
+  },
+  {
+   "id": "slinger",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Hondero grot",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       360
+      ],
+      [
+       4,
+       80
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 520
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "ARTE-01 Hondero",
+   "frameW": 192,
+   "frameH": 192,
+   "aprobado": "Ramon, 22/12/2026",
+   "nota": "ChatGPT, ARTE-01 (Hondero-Animaciones-Aprobadas.zip), copiado sin recomprimir. Sin versión hd.",
+   "file": "combate/unidades/medio/slinger.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 207006
+  },
+  {
+   "id": "mara",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Mara",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       360
+      ],
+      [
+       4,
+       80
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 520
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "ARTE-01 Mara",
+   "frameW": 192,
+   "frameH": 192,
+   "aprobado": "Ramon, 22/12/2026",
+   "nota": "ChatGPT, ARTE-01 (Mara-Animaciones-Aprobadas.zip), copiado sin recomprimir. Sin versión hd.",
+   "file": "combate/unidades/medio/mara.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 174436
+  },
+  {
+   "id": "mara_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "ChatGPT, ARTE-01 (Mara-Animaciones-Aprobadas.zip), copiado sin recomprimir. Sin versión hd.",
+   "aprobado": "Ramon, 22/12/2026",
+   "file": "retratos/medio/mara.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 10066
+  },
+  {
+   "id": "ox",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Señor de la ceniza",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "ARTE-01 Fortín B",
+   "frameW": 192,
+   "frameH": 192,
+   "aprobado": "Ramon, 22/12/2026",
+   "nota": "ChatGPT, ARTE-01 (Fortin-Animaciones-Aprobadas.zip), copiado sin recomprimir. Sin versión hd.",
+   "file": "combate/unidades/medio/ox.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 266630
+  },
+  {
+   "id": "honda_fx",
+   "tipo": "hoja",
+   "layer": "efectos",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "columnas": 4,
+   "filas": 4,
+   "frameW": 128,
+   "frameH": 128,
+   "nota": "Giro de la honda; fotograma y posición según honda.json",
+   "file": "combate/efectos/honda.webp",
+   "widthPx": 512,
+   "heightPx": 512,
+   "calidad": "medio",
+   "bytes": 22062
+  },
+  {
+   "id": "piedra_fx",
+   "tipo": "proyectil",
+   "layer": "efectos",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "Lado 14 en coordenadas de celda; honda.json",
+   "file": "combate/efectos/piedra.png",
+   "widthPx": 32,
+   "heightPx": 32,
+   "calidad": "medio",
+   "bytes": 1637
+  },
+  {
+   "id": "mara_flecha",
+   "tipo": "proyectil",
+   "layer": "efectos",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "Suelta y origen en mara_disparo.json",
+   "file": "combate/efectos/mara_flecha.png",
+   "widthPx": 96,
+   "heightPx": 16,
+   "calidad": "medio",
+   "bytes": 617
   },
   {
    "id": "whistler_retrato",
@@ -5973,6 +7027,132 @@
    "heightPx": 128,
    "calidad": "medio",
    "bytes": 10216
+  },
+  {
+   "id": "guard_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/hd/guard.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 29884
+  },
+  {
+   "id": "guard_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/medio/guard.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 9134
+  },
+  {
+   "id": "cleaver_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/hd/cleaver.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 34196
+  },
+  {
+   "id": "cleaver_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/medio/cleaver.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 10488
+  },
+  {
+   "id": "slinger_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/hd/slinger.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 34012
+  },
+  {
+   "id": "slinger_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/medio/slinger.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 11426
+  },
+  {
+   "id": "ox_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/hd/ox.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 37406
+  },
+  {
+   "id": "ox_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/medio/ox.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 12238
+  },
+  {
+   "id": "mara_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/hd/mara.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 24016
   },
   {
    "id": "forest_combate",
