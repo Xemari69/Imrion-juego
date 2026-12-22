@@ -1,7 +1,7 @@
 // Service worker de Imrion. Generado en la compilación (vite.config.ts → pwa/sw.template.js).
 // Guarda en caché todos los archivos del juego para jugar sin conexión.
 // No toca la partida: esta vive en localStorage (imrion.save.A/B), fuera de la caché.
-const VERSION = 'fc0ab44b43a4';
+const VERSION = '9dbb7ed4b40d';
 const CACHE = 'imrion-' + VERSION;
 const FILES = [
   "./",
@@ -148,16 +148,20 @@ const FILES = [
   "./assets/alegreya-BG9rTJo4.woff2",
   "./assets/alegreya-italic-CLRFusCx.woff2",
   "./assets/barra-DlqEslkx.png",
+  "./assets/boton-B-Kr5o7p.webp",
   "./assets/boton-BXkLyv7Y.png",
   "./assets/boton_apagado-D2lPcw62.png",
   "./assets/boton_foco-Cyk9JONK.png",
   "./assets/boton_jade-C_m-ZlRH.png",
   "./assets/boton_peligro-BbLS4wyX.png",
+  "./assets/cara_imrion-Db9ri6bX.webp",
+  "./assets/cara_lancero-B9beEPCw.webp",
   "./assets/cinzel-DMUuCU8H.woff2",
   "./assets/filigrana-BnvaFoUR.png",
   "./assets/icono_tonico-DVTHkKhx.png",
-  "./assets/index-CEmeD6lY.css",
-  "./assets/index-CW1Pnz5L.js",
+  "./assets/iconos-BQ92Bgtv.webp",
+  "./assets/index-9m5Mt8Vn.css",
+  "./assets/index-JggUzqMK.js",
   "./assets/lugar_arco-CJefCwPF.png",
   "./assets/lugar_estandarte-CWzJBjGt.png",
   "./assets/lugar_fortin-CSFfcki1.png",
@@ -173,6 +177,7 @@ const FILES = [
   "./assets/nav_mundo-DQ80BJFs.png",
   "./assets/nav_refugio-DkPXlqH-.png",
   "./assets/palanca-MvuqeRaW.png",
+  "./assets/panel-CLfLVaIv.webp",
   "./assets/sello_cerrado-Ce5N-OgL.png",
   "./assets/sello_disponible-C7ZCWion.png",
   "./assets/sello_seguro-CNHgkWPG.png",
