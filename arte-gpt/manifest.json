@@ -21,7 +21,10 @@
   "jezzail": "Jezzail",
   "alimana": "Alimaña",
   "rataogor": "Rataogor",
-  "amerratadora": "Amerratadora"
+  "amerratadora": "Amerratadora",
+  "senor_ceniza": "Señor de la Ceniza",
+  "whistler": "Pastor",
+  "hopper": "Bestia saltadora"
  },
  "assets": [
   {
@@ -5072,6 +5075,906 @@
    "bytes": 49318
   },
   {
+   "id": "senor_ceniza",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Señor de la Ceniza",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "nota": "G09 trae 9 poses en 3×3; se reordenan al 4×4 común (0–1 reposo, 2–5 ataque, 6 defensa, 7 impacto, 8–11 especial, 12–13 victoria, 14–15 derrota). Defensa = guardia con la espada (pose 6 de G09), impacto = pose 7; especial = ataque con resplandor de brasas; victoria = reposo y espada en alto. Pendiente de que ChatGPT dibuje especial y victoria propios.",
+   "origen": "05_ARTE G09-Ceniza.html",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/unidades/hd/senor_ceniza.webp",
+   "widthPx": 1536,
+   "heightPx": 1536,
+   "calidad": "hd",
+   "bytes": 738852
+  },
+  {
+   "id": "senor_ceniza",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Señor de la Ceniza",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "nota": "G09 trae 9 poses en 3×3; se reordenan al 4×4 común (0–1 reposo, 2–5 ataque, 6 defensa, 7 impacto, 8–11 especial, 12–13 victoria, 14–15 derrota). Defensa = guardia con la espada (pose 6 de G09), impacto = pose 7; especial = ataque con resplandor de brasas; victoria = reposo y espada en alto. Pendiente de que ChatGPT dibuje especial y victoria propios.",
+   "origen": "05_ARTE G09-Ceniza.html",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/senor_ceniza.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 243026
+  },
+  {
+   "id": "senor_ceniza_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático",
+   "file": "retratos/hd/senor_ceniza.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 26628
+  },
+  {
+   "id": "senor_ceniza_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático",
+   "file": "retratos/medio/senor_ceniza.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 10426
+  },
+  {
+   "id": "panel_ordenes",
+   "tipo": "fondo",
+   "layer": "interfaz",
+   "anchorX": 0,
+   "anchorY": 0,
+   "ajuste": "estirar",
+   "zona": "tercio inferior: de y=0.67·altoCSS hasta el final, ancho completo",
+   "nota": "Marco dorado con remate jade (G08-Acero y G09). Iconos de Ataque/Especial/Defensa se dibujan por código en G08-Acero.",
+   "origen": "05_ARTE G08-Acero.html",
+   "file": "combate/interfaz/hd/panel_ordenes.webp",
+   "widthPx": 1080,
+   "heightPx": 720,
+   "calidad": "hd",
+   "bytes": 33026
+  },
+  {
+   "id": "panel_ordenes",
+   "tipo": "fondo",
+   "layer": "interfaz",
+   "anchorX": 0,
+   "anchorY": 0,
+   "ajuste": "estirar",
+   "zona": "tercio inferior: de y=0.67·altoCSS hasta el final, ancho completo",
+   "nota": "Marco dorado con remate jade (G08-Acero y G09). Iconos de Ataque/Especial/Defensa se dibujan por código en G08-Acero.",
+   "origen": "05_ARTE G08-Acero.html",
+   "file": "combate/interfaz/medio/panel_ordenes.webp",
+   "widthPx": 720,
+   "heightPx": 480,
+   "calidad": "medio",
+   "bytes": 17470
+  },
+  {
+   "id": "whistler",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Pastor",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "ARTE-01 F01",
+   "frameW": 192,
+   "frameH": 192,
+   "nota": "Hoja de ChatGPT (ARTE-01, F01-Animaciones.zip), copiada sin recomprimir. Sin versión hd.",
+   "file": "combate/unidades/medio/whistler.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 219868
+  },
+  {
+   "id": "hopper",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Bestia saltadora",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "ARTE-01 F01",
+   "frameW": 192,
+   "frameH": 192,
+   "nota": "Hoja de ChatGPT (ARTE-01, F01-Animaciones.zip), copiada sin recomprimir. Sin versión hd.",
+   "file": "combate/unidades/medio/hopper.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 171624
+  },
+  {
+   "id": "whistler_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/hd/whistler.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 21232
+  },
+  {
+   "id": "whistler_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/medio/whistler.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 7612
+  },
+  {
+   "id": "hopper_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/hd/hopper.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 31854
+  },
+  {
+   "id": "hopper_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte del original estático ARTE-01",
+   "file": "retratos/medio/hopper.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 10216
+  },
+  {
    "id": "forest_combate",
    "tipo": "fondo",
    "layer": "fondo",
@@ -5296,12 +6199,12 @@
    "anchorY": 1,
    "ajuste": "cubrir",
    "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
-   "origen": "05_ARTE G07-Fortin.html",
+   "origen": "05_ARTE G09-Ceniza.html",
    "file": "combate/fondos/hd/fort.webp",
    "widthPx": 1080,
    "heightPx": 1440,
    "calidad": "hd",
-   "bytes": 400476
+   "bytes": 354494
   },
   {
    "id": "fort_combate",
@@ -5312,12 +6215,12 @@
    "anchorY": 1,
    "ajuste": "cubrir",
    "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
-   "origen": "05_ARTE G07-Fortin.html",
+   "origen": "05_ARTE G09-Ceniza.html",
    "file": "combate/fondos/medio/fort.webp",
    "widthPx": 720,
    "heightPx": 960,
    "calidad": "medio",
-   "bytes": 218526
+   "bytes": 203596
   },
   {
    "id": "fort_llegada",
@@ -5378,6 +6281,36 @@
    "heightPx": 1600,
    "calidad": "medio",
    "bytes": 262630
+  },
+  {
+   "id": "fort_combate_jefe_pintado",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "fort",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Fortin.html",
+   "file": "lugares/fort/hd/combate_jefe_pintado.webp",
+   "widthPx": 1080,
+   "heightPx": 1440,
+   "calidad": "hd",
+   "bytes": 400476
+  },
+  {
+   "id": "fort_combate_jefe_pintado",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "fort",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Fortin.html",
+   "file": "lugares/fort/medio/combate_jefe_pintado.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 218526
   },
   {
    "id": "ruin_llegada",
