@@ -1,0 +1,183 @@
+{
+ "nota": "Coordenadas de G08 en px CSS para un ancho de 360 y alto de referencia 800; y se escala por altoCSS/800 y size también. (x,y) son los pies; el sprite se dibuja con ancla (0.5,0.9375) y lado size. Toque: |dx|<76 (patrulla) o <41 (ejército) y de y-0.82·size a y+24. Tercio inferior (y>0.67·alto) reservado a órdenes. Las cifras ×N, barras y nombres van en la capa de interfaz, nunca en el sprite.",
+ "patrulla_F01": [
+  {
+   "arte": "imrion",
+   "x": 88,
+   "y": 465,
+   "size": 183,
+   "rotulo": "Imrion"
+  },
+  {
+   "arte": "vindicador",
+   "x": 267,
+   "y": 442,
+   "size": 168,
+   "contador": 5
+  },
+  {
+   "arte": "alimana",
+   "x": 94,
+   "y": 221,
+   "size": 169,
+   "rotulo": "Cabecilla"
+  },
+  {
+   "arte": "rata_clan",
+   "x": 266,
+   "y": 203,
+   "size": 156,
+   "contador": 3
+  }
+ ],
+ "ejercito_completo": [
+  {
+   "arte": "imrion",
+   "x": 44,
+   "y": 422,
+   "size": 108
+  },
+  {
+   "arte": "vindicador",
+   "x": 124,
+   "y": 365,
+   "size": 99
+  },
+  {
+   "arte": "liberador",
+   "x": 212,
+   "y": 365,
+   "size": 99
+  },
+  {
+   "arte": "inculpador",
+   "x": 303,
+   "y": 365,
+   "size": 99
+  },
+  {
+   "arte": "vigilor",
+   "x": 119,
+   "y": 488,
+   "size": 98
+  },
+  {
+   "arte": "fulminator",
+   "x": 208,
+   "y": 488,
+   "size": 111
+  },
+  {
+   "arte": "dracotormenta",
+   "x": 304,
+   "y": 488,
+   "size": 115
+  },
+  {
+   "arte": "vidente_gris",
+   "x": 44,
+   "y": 181,
+   "size": 108
+  },
+  {
+   "arte": "globadier",
+   "x": 124,
+   "y": 124,
+   "size": 94
+  },
+  {
+   "arte": "rata_clan",
+   "x": 210,
+   "y": 124,
+   "size": 93
+  },
+  {
+   "arte": "jezzail",
+   "x": 303,
+   "y": 124,
+   "size": 103
+  },
+  {
+   "arte": "alimana",
+   "x": 118,
+   "y": 234,
+   "size": 98
+  },
+  {
+   "arte": "rataogor",
+   "x": 208,
+   "y": 234,
+   "size": 113
+  },
+  {
+   "arte": "amerratadora",
+   "x": 305,
+   "y": 234,
+   "size": 100
+  }
+ ],
+ "barra": {
+  "ancho": "86 (patrulla), 59 (ejército), 83 jefe en ejército",
+  "alto": 4,
+  "colorAliado": "#70edc7",
+  "colorEnemigo": "#ff8665"
+ },
+ "ejemploCifras": {
+  "Imrion": {
+   "efectivos": null,
+   "saludPorSoldado": 120
+  },
+  "Vindicador": {
+   "efectivos": 25,
+   "saludPorSoldado": 10
+  },
+  "Liberador": {
+   "efectivos": 15,
+   "saludPorSoldado": 12
+  },
+  "Inculpador": {
+   "efectivos": 10,
+   "saludPorSoldado": 12
+  },
+  "Vigilor": {
+   "efectivos": 12,
+   "saludPorSoldado": 8
+  },
+  "Fulminator": {
+   "efectivos": 4,
+   "saludPorSoldado": 30
+  },
+  "Dracotormenta": {
+   "efectivos": 1,
+   "saludPorSoldado": 100
+  },
+  "Vidente Gris": {
+   "efectivos": null,
+   "saludPorSoldado": 110
+  },
+  "Globadier": {
+   "efectivos": 5,
+   "saludPorSoldado": 12
+  },
+  "Rata de Clan": {
+   "efectivos": 50,
+   "saludPorSoldado": 5
+  },
+  "Jezzail": {
+   "efectivos": 6,
+   "saludPorSoldado": 12
+  },
+  "Alimaña": {
+   "efectivos": 24,
+   "saludPorSoldado": 10
+  },
+  "Rataogor": {
+   "efectivos": 8,
+   "saludPorSoldado": 24
+  },
+  "Amerratadora": {
+   "efectivos": 3,
+   "saludPorSoldado": 36
+  }
+ }
+}

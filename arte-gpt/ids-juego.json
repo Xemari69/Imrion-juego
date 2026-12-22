@@ -1,0 +1,43 @@
+{
+ "nota": "Tabla id de juego → id de arte. 'provisional' = ChatGPT aún no ha dibujado ese tipo; se usa la figura indicada mientras tanto (así lo hace G07). null = sin arte.",
+ "aliados": {
+  "imrion": "imrion",
+  "vanguard": "vindicador",
+  "liberators": "liberador",
+  "wings": "inculpador",
+  "lantern": null,
+  "mara": null
+ },
+ "aliadosSinIdDeJuego": ["vigilor", "fulminator", "dracotormenta"],
+ "enemigos": {
+  "whistler": {"arte": "alimana", "rotulo": "Cabecilla", "provisional": true, "nota": "F01 de G08 usa la Alimaña como jefe"},
+  "piper": {"arte": "alimana", "provisional": true},
+  "hopper": {"arte": "rata_clan", "provisional": true, "nota": "F01 de G08: criatura ×3 = Rata de Clan"},
+  "rat": "rata_clan",
+  "ogre": "rataogor",
+  "seer": "vidente_gris",
+  "engineer": {"arte": "globadier", "provisional": true},
+  "marshal": {"arte": "alimana", "provisional": true},
+  "sapper": {"arte": "amerratadora", "provisional": true},
+  "slinger": {"arte": "jezzail", "provisional": true},
+  "guard": {"arte": "alimana", "rotulo": "Guardia", "provisional": true, "nota": "G07 Puente y Fortín"},
+  "cleaver": {"arte": "rata_clan", "provisional": true, "nota": "G07 Puente"},
+  "ox": {"arte": null, "nota": "Señor de la ceniza: solo aparece pintado en el fondo del Fortín"},
+  "tusk": null, "drummer": null, "giant": null, "wisp": null, "shade": null, "veil": null, "bell": null, "quarry": null
+ },
+ "lugares": {
+  "base": "refugio/",
+  "town": "lugares/town/ (llegada, mapa_mini, puntos.json)",
+  "forest": "combate/fondos/forest + lugares/forest/llegada",
+  "bridge": "combate/fondos/bridge + lugares/bridge/llegada",
+  "mine": "combate/fondos/mine + lugares/mine/ (llegada, forja_hachas)",
+  "ruin": "lugares/ruin/ (llegada, sello, sello_roto); sin combate",
+  "fort": "combate/fondos/fort + lugares/fort/ (llegada, victoria)"
+ },
+ "refugio": {
+  "abbey": "abadia (pintada en el fondo, sellada)",
+  "temple": "templo", "barracks": "cuartel", "forge": "forja", "market": "mercado",
+  "fire": null, "camp": "refugio_fondo",
+  "sinIdDeJuego": ["atalaya", "mando", "taberna", "establos", "trofeos"]
+ }
+}

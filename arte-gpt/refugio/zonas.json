@@ -1,0 +1,476 @@
+{
+ "levels": [
+  "Campamento entre ruinas",
+  "Campamento fortificado",
+  "Aldea amurallada",
+  "Ciudadela militar",
+  "Gran fortaleza de Jade"
+ ],
+ "viewBox": [
+  360,
+  684
+ ],
+ "sites": [
+  {
+   "label": "Abadía de Jade",
+   "description": "Sellada. Reservada para la futura expedición de cuatro aventureros.",
+   "locked": true,
+   "touch": [
+    111.5,
+    73,
+    137,
+    56
+   ],
+   "x": 180,
+   "y": 113,
+   "id": "abadia",
+   "sizes": [],
+   "idJuego": "abbey"
+  },
+  {
+   "label": "Atalaya",
+   "description": "Vigilar las rutas y anticipar amenazas en el valle.",
+   "locked": false,
+   "touch": [
+    10,
+    126,
+    84,
+    56
+   ],
+   "x": 52,
+   "y": 166,
+   "id": "atalaya",
+   "sizes": [
+    {
+     "w": 82,
+     "h": 90.4
+    },
+    {
+     "w": 70.85,
+     "h": 92.8
+    },
+    {
+     "w": 82.6,
+     "h": 95.2
+    },
+    {
+     "w": 65.55,
+     "h": 97.6
+    },
+    {
+     "w": 72.97,
+     "h": 100
+    }
+   ],
+   "idJuego": null
+  },
+  {
+   "label": "Templo",
+   "description": "Recuperar a los heridos tras una batalla.",
+   "locked": false,
+   "touch": [
+    262,
+    126,
+    82,
+    56
+   ],
+   "x": 303,
+   "y": 166,
+   "id": "templo",
+   "sizes": [
+    {
+     "w": 88.59,
+     "h": 76.99
+    },
+    {
+     "w": 90.94,
+     "h": 90.94
+    },
+    {
+     "w": 93.3,
+     "h": 82.37
+    },
+    {
+     "w": 95.65,
+     "h": 96.2
+    },
+    {
+     "w": 81.27,
+     "h": 99
+    }
+   ],
+   "idJuego": "temple"
+  },
+  {
+   "label": "Salón de mando",
+   "description": "Organizar las mejoras de la base y consultar los objetivos.",
+   "locked": false,
+   "touch": [
+    105.5,
+    196,
+    149,
+    56
+   ],
+   "x": 180,
+   "y": 236,
+   "id": "mando",
+   "sizes": [
+    {
+     "w": 121.84,
+     "h": 105.77
+    },
+    {
+     "w": 133.1,
+     "h": 108.58
+    },
+    {
+     "w": 135.05,
+     "h": 111.38
+    },
+    {
+     "w": 127.52,
+     "h": 114.19
+    },
+    {
+     "w": 123.01,
+     "h": 117
+    }
+   ],
+   "idJuego": null
+  },
+  {
+   "label": "Cuartel",
+   "description": "Reponer las bajas definitivas de los regimientos.",
+   "locked": false,
+   "touch": [
+    26,
+    272,
+    88,
+    56
+   ],
+   "x": 70,
+   "y": 312,
+   "id": "cuartel",
+   "sizes": [
+    {
+     "w": 102.01,
+     "h": 75.94
+    },
+    {
+     "w": 108.21,
+     "h": 77.95
+    },
+    {
+     "w": 108.72,
+     "h": 79.97
+    },
+    {
+     "w": 118.19,
+     "h": 81.98
+    },
+    {
+     "w": 112.38,
+     "h": 84
+    }
+   ],
+   "idJuego": "barracks"
+  },
+  {
+   "label": "Herrería",
+   "description": "Reforzar el equipo con los materiales del valle.",
+   "locked": false,
+   "touch": [
+    247,
+    272,
+    96,
+    56
+   ],
+   "x": 295,
+   "y": 312,
+   "id": "forja",
+   "sizes": [
+    {
+     "w": 94.18,
+     "h": 90.4
+    },
+    {
+     "w": 98.9,
+     "h": 92.8
+    },
+    {
+     "w": 99.66,
+     "h": 95.2
+    },
+    {
+     "w": 111.54,
+     "h": 97.6
+    },
+    {
+     "w": 104.31,
+     "h": 100
+    }
+   ],
+   "idJuego": "forge"
+  },
+  {
+   "label": "Mercado",
+   "description": "Comprar suministros para la próxima salida.",
+   "locked": false,
+   "touch": [
+    10,
+    364,
+    98,
+    56
+   ],
+   "x": 59,
+   "y": 404,
+   "id": "mercado",
+   "sizes": [
+    {
+     "w": 103.06,
+     "h": 74.26
+    },
+    {
+     "w": 103.29,
+     "h": 80.74
+    },
+    {
+     "w": 108.53,
+     "h": 79.33
+    },
+    {
+     "w": 111.26,
+     "h": 81.8
+    },
+    {
+     "w": 111.11,
+     "h": 87
+    }
+   ],
+   "idJuego": "market"
+  },
+  {
+   "label": "Taberna",
+   "description": "Escuchar rumores sobre misiones y viajeros.",
+   "locked": false,
+   "touch": [
+    244,
+    364,
+    94,
+    56
+   ],
+   "x": 291,
+   "y": 404,
+   "id": "taberna",
+   "sizes": [
+    {
+     "w": 86.9,
+     "h": 78.65
+    },
+    {
+     "w": 81.77,
+     "h": 80.74
+    },
+    {
+     "w": 93.64,
+     "h": 82.82
+    },
+    {
+     "w": 89.58,
+     "h": 84.91
+    },
+    {
+     "w": 97.25,
+     "h": 87
+    }
+   ],
+   "idJuego": null
+  },
+  {
+   "label": "Establos",
+   "description": "Preparar las monturas de la hueste.",
+   "locked": false,
+   "touch": [
+    30,
+    474,
+    96,
+    56
+   ],
+   "x": 78,
+   "y": 514,
+   "id": "establos",
+   "sizes": [
+    {
+     "w": 115.35,
+     "h": 81.36
+    },
+    {
+     "w": 103.87,
+     "h": 83.52
+    },
+    {
+     "w": 104.84,
+     "h": 85.68
+    },
+    {
+     "w": 124.24,
+     "h": 87.84
+    },
+    {
+     "w": 110.12,
+     "h": 90
+    }
+   ],
+   "idJuego": null
+  },
+  {
+   "label": "Sala de trofeos",
+   "description": "Exponer los trofeos de las victorias de Imrion.",
+   "locked": false,
+   "touch": [
+    217,
+    474,
+    138,
+    56
+   ],
+   "x": 286,
+   "y": 514,
+   "id": "trofeos",
+   "sizes": [
+    {
+     "w": 99.42,
+     "h": 84.07
+    },
+    {
+     "w": 99.16,
+     "h": 86.3
+    },
+    {
+     "w": 107.78,
+     "h": 88.54
+    },
+    {
+     "w": 105.72,
+     "h": 90.77
+    },
+    {
+     "w": 97.37,
+     "h": 93
+    }
+   ],
+   "idJuego": null
+  }
+ ],
+ "paths": {
+  "fondo": "assets/terreno.webp",
+  "atalaya1": "assets/atalaya1.png",
+  "mando1": "assets/mando1.png",
+  "templo1": "assets/templo1.png",
+  "cuartel1": "assets/cuartel1.png",
+  "forja1": "assets/forja1.png",
+  "mercado1": "assets/mercado1.png",
+  "taberna1": "assets/taberna1.png",
+  "establos1": "assets/establos1.png",
+  "trofeos1": "assets/trofeos1.png",
+  "atalaya2": "assets/atalaya2.png",
+  "mando2": "assets/mando2.png",
+  "templo2": "assets/templo2.png",
+  "cuartel2": "assets/cuartel2.png",
+  "forja2": "assets/forja2.png",
+  "mercado2": "assets/mercado2.png",
+  "taberna2": "assets/taberna2.png",
+  "establos2": "assets/establos2.png",
+  "trofeos2": "assets/trofeos2.png",
+  "atalaya3": "assets/atalaya3.png",
+  "mando3": "assets/mando3.png",
+  "templo3": "assets/templo3.png",
+  "cuartel3": "assets/cuartel3.png",
+  "forja3": "assets/forja3.png",
+  "mercado3": "assets/mercado3.png",
+  "taberna3": "assets/taberna3.png",
+  "establos3": "assets/establos3.png",
+  "trofeos3": "assets/trofeos3.png",
+  "atalaya4": "assets/atalaya4.png",
+  "mando4": "assets/mando4.png",
+  "templo4": "assets/templo4.png",
+  "cuartel4": "assets/cuartel4.png",
+  "forja4": "assets/forja4.png",
+  "mercado4": "assets/mercado4.png",
+  "taberna4": "assets/taberna4.png",
+  "establos4": "assets/establos4.png",
+  "trofeos4": "assets/trofeos4.png",
+  "atalaya5": "assets/atalaya5.png",
+  "mando5": "assets/mando5.png",
+  "templo5": "assets/templo5.png",
+  "cuartel5": "assets/cuartel5.png",
+  "forja5": "assets/forja5.png",
+  "mercado5": "assets/mercado5.png",
+  "taberna5": "assets/taberna5.png",
+  "establos5": "assets/establos5.png",
+  "trofeos5": "assets/trofeos5.png"
+ },
+ "nota": "Coordenadas en px CSS sobre viewBox 360×684 (fondo a ancho completo). Edificio: ancla (0.5,1) en (x,y) con tamaño sizes[nivel-1]. touch = [x, y, ancho, alto] desde la esquina superior izquierda. idJuego = id de src/content/refugio-zonas.json cuando existe.",
+ "luces": {
+  "antorchas": [
+   [
+    121,
+    587
+   ],
+   [
+    232,
+    587
+   ],
+   [
+    119,
+    113
+   ],
+   [
+    202,
+    113
+   ],
+   [
+    158,
+    420
+   ],
+   [
+    217,
+    420
+   ],
+   [
+    137,
+    228
+   ],
+   [
+    222,
+    228
+   ],
+   [
+    255,
+    303
+   ],
+   [
+    92,
+    400
+   ]
+  ],
+  "humo": [
+   "forja",
+   "taberna"
+  ],
+  "estandartes": [
+   [
+    120,
+    226
+   ],
+   [
+    214,
+    226
+   ],
+   [
+    116,
+    303
+   ]
+  ],
+  "nota": "Efectos de código de G05 (resplandor, humo, banderas, lluvia); no son imágenes."
+ }
+}

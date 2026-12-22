@@ -1,0 +1,288 @@
+{
+  "w": 393,
+  "h": 789,
+  "scale": 1,
+  "ordersY": 526,
+  "meta": [
+    {
+      "id": "jefe",
+      "file": "e/jefe.png",
+      "x": 52,
+      "y": 178,
+      "width": 91,
+      "height": 84,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        14,
+        113,
+        76,
+        80
+      ],
+      "count": null,
+      "health": 0.67
+    },
+    {
+      "id": "mago",
+      "file": "e/mago.png",
+      "x": 151,
+      "y": 129,
+      "width": 74,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        113,
+        64,
+        76,
+        80
+      ],
+      "count": 5,
+      "health": 0.8
+    },
+    {
+      "id": "ballesta",
+      "file": "e/ballesta.png",
+      "x": 247,
+      "y": 129,
+      "width": 75,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        209,
+        64,
+        76,
+        80
+      ],
+      "count": 50,
+      "health": 0.93
+    },
+    {
+      "id": "demonio",
+      "file": "e/demonio.png",
+      "x": 343,
+      "y": 129,
+      "width": 76,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        305,
+        64,
+        76,
+        80
+      ],
+      "count": 6,
+      "health": 0.8
+    },
+    {
+      "id": "guardia",
+      "file": "e/guardia.png",
+      "x": 151,
+      "y": 227,
+      "width": 69,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        113,
+        162,
+        76,
+        80
+      ],
+      "count": 24,
+      "health": 0.6
+    },
+    {
+      "id": "bestia",
+      "file": "e/bestia.png",
+      "x": 247,
+      "y": 227,
+      "width": 76,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        209,
+        162,
+        76,
+        80
+      ],
+      "count": 8,
+      "health": 0.81
+    },
+    {
+      "id": "trol",
+      "file": "e/trol.png",
+      "x": 343,
+      "y": 227,
+      "width": 76,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        305,
+        162,
+        76,
+        80
+      ],
+      "count": 3,
+      "health": 1
+    },
+    {
+      "id": "imrion",
+      "file": "a/imrion.png",
+      "x": 52,
+      "y": 433,
+      "width": 91,
+      "height": 80,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        14,
+        368,
+        76,
+        80
+      ],
+      "count": null,
+      "health": 0.85
+    },
+    {
+      "id": "vindicador",
+      "file": "a/vindicador.png",
+      "x": 151,
+      "y": 384,
+      "width": 55,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        113,
+        319,
+        76,
+        80
+      ],
+      "count": 25,
+      "health": 1
+    },
+    {
+      "id": "liberador",
+      "file": "a/liberador.png",
+      "x": 247,
+      "y": 384,
+      "width": 74,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        209,
+        319,
+        76,
+        80
+      ],
+      "count": 15,
+      "health": 0.7
+    },
+    {
+      "id": "inculpador",
+      "file": "a/inculpador.png",
+      "x": 343,
+      "y": 384,
+      "width": 74,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        305,
+        319,
+        76,
+        80
+      ],
+      "count": 10,
+      "health": 0.95
+    },
+    {
+      "id": "arquero",
+      "file": "a/arquero.png",
+      "x": 151,
+      "y": 482,
+      "width": 74,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        113,
+        417,
+        76,
+        80
+      ],
+      "count": 12,
+      "health": 0.8
+    },
+    {
+      "id": "caballeria",
+      "file": "a/caballeria.png",
+      "x": 247,
+      "y": 482,
+      "width": 74,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        209,
+        417,
+        76,
+        80
+      ],
+      "count": 4,
+      "health": 1
+    },
+    {
+      "id": "dragon",
+      "file": "a/dragon.png",
+      "x": 343,
+      "y": 482,
+      "width": 74,
+      "height": 74,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "touch": [
+        305,
+        417,
+        76,
+        80
+      ],
+      "count": 1,
+      "health": 1
+    }
+  ]
+}

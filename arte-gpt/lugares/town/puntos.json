@@ -1,0 +1,24 @@
+{
+ "nota": "Coordenadas normalizadas sobre la llegada de Villalumbre (x·360, y·800 con la imagen centrada en vertical).",
+ "puntos": [
+  {
+   "id": "inn",
+   "nombre": "Posada",
+   "x": 0.216,
+   "y": 0.485
+  },
+  {
+   "id": "apothecary",
+   "nombre": "Botica",
+   "x": 0.8,
+   "y": 0.54
+  },
+  {
+   "id": "mara",
+   "nombre": "Mara",
+   "x": 0.4,
+   "y": 0.624
+  }
+ ],
+ "areaTactil": "92 × 46 px CSS centrada en el punto"
+}

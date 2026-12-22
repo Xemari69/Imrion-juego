@@ -1,0 +1,971 @@
+{
+ "version": 3,
+ "formatos": [
+  "ogg",
+  "m4a"
+ ],
+ "base": "audio/",
+ "nota": "Todo el audio es original, sintetizado con los scripts de generador/. Bucles sin costura: loopStart=0, loopEnd=duracion.",
+ "musica": {
+  "h1_titulo": {
+   "archivo": "musica/h1_titulo",
+   "hito": "H1",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 53.333,
+   "uso": "Pantalla de título",
+   "descripcion": "Tema de Imrion: cuerno y arpa sobre cuerdas, re menor"
+  },
+  "h1_refugio_noche": {
+   "archivo": "musica/h1_refugio_noche",
+   "hito": "H1",
+   "bucle": true,
+   "volumen": 0.6,
+   "duracion": 58.182,
+   "uso": "Refugio y mundo de noche, bajo la lluvia (antes de fundar)",
+   "descripcion": "Laúd y flauta tranquilos; se oye junto al ambiente «lluvia»"
+  },
+  "h1_campamento": {
+   "archivo": "musica/h1_campamento",
+   "hito": "H1",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 45.0,
+   "uso": "Refugio tras fundar el campamento",
+   "descripcion": "Danza lenta 3/4 de laúd, flauta y pandero junto al fuego"
+  },
+  "h1_combate": {
+   "archivo": "musica/h1_combate",
+   "hito": "H1",
+   "bucle": true,
+   "volumen": 0.75,
+   "duracion": 27.826,
+   "uso": "Combate contra saltadores / entrenamiento",
+   "descripcion": "Ostinato de cuerdas graves, tambores y metales"
+  },
+  "h1_jefe_silbador": {
+   "archivo": "musica/h1_jefe_silbador",
+   "hito": "H1",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 26.667,
+   "uso": "Combate con el Silbador presente",
+   "descripcion": "Modo frigio, coro grave y llamadas de silbato de hueso"
+  },
+  "h1_victoria": {
+   "archivo": "musica/h1_victoria",
+   "hito": "H1",
+   "bucle": false,
+   "volumen": 0.8,
+   "duracion": 8.196,
+   "uso": "Fin de combate ganado (no en bucle)",
+   "descripcion": "Fanfarria breve en re mayor"
+  },
+  "h1_derrota": {
+   "archivo": "musica/h1_derrota",
+   "hito": "H1",
+   "bucle": false,
+   "volumen": 0.8,
+   "duracion": 13.792,
+   "uso": "Pantalla de derrota (no en bucle)",
+   "descripcion": "Cuerdas descendentes y cuerno lejano"
+  },
+  "h1_amanecer": {
+   "archivo": "musica/h1_amanecer",
+   "hito": "H1",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 29.091,
+   "uso": "Cierre de F01: cuerno distante y luz de amanecer",
+   "descripcion": "Empieza con la llamada de cuerno; re mayor"
+  },
+  "h2_valle": {
+   "archivo": "musica/h2_valle",
+   "hito": "H2",
+   "bucle": true,
+   "volumen": 0.75,
+   "duracion": 38.4,
+   "uso": "Mapa del valle ampliado (F02–F05)",
+   "descripcion": "Sol dórico, aventura"
+  },
+  "h2_aldea_mercado": {
+   "archivo": "musica/h2_aldea_mercado",
+   "hito": "H2",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 32.727,
+   "uso": "Aldea y mercado (F03)",
+   "descripcion": "Giga alegre de flauta y laúd"
+  },
+  "h2_cueva_subsuelo": {
+   "archivo": "musica/h2_cueva_subsuelo",
+   "hito": "H2",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 48.0,
+   "uso": "Cueva (H2) y subsuelo (F09)",
+   "descripcion": "Dron, gotas de celesta, coro lejano"
+  },
+  "h2_templo_muertos": {
+   "archivo": "musica/h2_templo_muertos",
+   "hito": "H2",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 49.655,
+   "uso": "Templo, espectros y braseros (F04, F08)",
+   "descripcion": "Coro, campana grave, si menor"
+  },
+  "h2_combate_orcos": {
+   "archivo": "musica/h2_combate_orcos",
+   "hito": "H2",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 32.0,
+   "uso": "Combates contra orcos (F02) y jefes de H2",
+   "descripcion": "Tambores de guerra y metales oscuros"
+  },
+  "h3_asedio": {
+   "archivo": "musica/h3_asedio",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 34.286,
+   "uso": "Defensa del refugio (F07) e invasión de ratas (F12)",
+   "descripcion": "Campana de alarma, redoble militar, metales"
+  },
+  "h5_abadia_jade": {
+   "archivo": "musica/h5_abadia_jade",
+   "hito": "H5",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 45.0,
+   "uso": "Abadía de Jade (solo cuando Ramón pida H5)",
+   "descripcion": "Celesta, coro y campanas; do# menor"
+  },
+  "h3_sala_guerra": {
+   "archivo": "musica/h3_sala_guerra",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 45.714,
+   "uso": "Sala de guerra (planificar F06–F12, turno mundial)",
+   "descripcion": "Pulso de cuerdas graves, cuerno y redoble"
+  },
+  "h3_marcha_ejercito": {
+   "archivo": "musica/h3_marcha_ejercito",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.75,
+   "duracion": 36.923,
+   "uso": "Mapa y desplazamientos del ejército (H3)",
+   "descripcion": "Marcha militar en si bemol, metales y caja"
+  },
+  "h3_combate_formacion": {
+   "archivo": "musica/h3_combate_formacion",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 25.263,
+   "uso": "Combate de formación (dos filas de tres)",
+   "descripcion": "Fa menor, ostinato rápido a 152"
+  },
+  "h3_combate_celestial": {
+   "archivo": "musica/h3_combate_celestial",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 27.429,
+   "uso": "Combates con refuerzos celestiales (F06)",
+   "descripcion": "Re mixolidio heroico, coro y campanas"
+  },
+  "h3_archivo_arcano": {
+   "archivo": "musica/h3_archivo_arcano",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 41.143,
+   "uso": "Archivo y especialista arcano (F08)",
+   "descripcion": "Arpa, celesta y coro lejano"
+  },
+  "h3_laboratorio": {
+   "archivo": "musica/h3_laboratorio",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 48.0,
+   "uso": "Experimentos prohibidos (F10)",
+   "descripcion": "Compás de 5/4, golpes metálicos, bajo cromático"
+  },
+  "h3_jefe_vidente": {
+   "archivo": "musica/h3_jefe_vidente",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 30.0,
+   "uso": "Jefe: el Vidente Gris (F11)",
+   "descripcion": "Coro oscuro, campanas, si frigio"
+  },
+  "h3_jefe_mariscal": {
+   "archivo": "musica/h3_jefe_mariscal",
+   "hito": "H3",
+   "bucle": true,
+   "volumen": 0.85,
+   "duracion": 28.235,
+   "uso": "Jefe final de la invasión (F12, oleada 3)",
+   "descripcion": "La pieza más intensa: coro, metales, timbales"
+  },
+  "h3_victoria_mayor": {
+   "archivo": "musica/h3_victoria_mayor",
+   "hito": "H3",
+   "bucle": false,
+   "volumen": 0.85,
+   "duracion": 11.567,
+   "uso": "Victoria en una gran defensa (F07, F12)",
+   "descripcion": "Fanfarria larga con coro"
+  },
+  "h3_motivo_piedra_sonora": {
+   "archivo": "musica/h3_motivo_piedra_sonora",
+   "hito": "H3",
+   "bucle": false,
+   "volumen": 0.7,
+   "duracion": 10.866,
+   "uso": "Recompensa «El eco del paso» (F08): motivo musical del refugio",
+   "descripcion": "Celesta y campana"
+  },
+  "h4_frontera": {
+   "archivo": "musica/h4_frontera",
+   "hito": "H4",
+   "bucle": true,
+   "volumen": 0.75,
+   "duracion": 41.739,
+   "uso": "Mapa de la frontera de cinco nodos",
+   "descripcion": "La dórico, cuerno, laúd y flauta"
+  },
+  "h4_taberna": {
+   "archivo": "musica/h4_taberna",
+   "hito": "H4",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 28.8,
+   "uso": "Taberna",
+   "descripcion": "Giga rápida en sol"
+  },
+  "h4_biblioteca": {
+   "archivo": "musica/h4_biblioteca",
+   "hito": "H4",
+   "bucle": true,
+   "volumen": 0.65,
+   "duracion": 43.636,
+   "uso": "Biblioteca",
+   "descripcion": "Arpa y flauta tranquilas"
+  },
+  "h4_establos_galope": {
+   "archivo": "musica/h4_establos_galope",
+   "hito": "H4",
+   "bucle": true,
+   "volumen": 0.75,
+   "duracion": 17.143,
+   "uso": "Establos y viaje a caballo (montura)",
+   "descripcion": "Ritmo de galope en 3/4"
+  },
+  "h4_combate_frontera": {
+   "archivo": "musica/h4_combate_frontera",
+   "hito": "H4",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 26.667,
+   "uso": "Combate de frontera (enemigos reforzados)",
+   "descripcion": "Sol menor, tambores 3-3-2"
+  },
+  "h4_alerta_ataque": {
+   "archivo": "musica/h4_alerta_ataque",
+   "hito": "H4",
+   "bucle": false,
+   "volumen": 0.85,
+   "duracion": 7.843,
+   "uso": "Aviso de ataque a un nodo",
+   "descripcion": "Campana y cuerno de alarma"
+  },
+  "h4_conquista": {
+   "archivo": "musica/h4_conquista",
+   "hito": "H4",
+   "bucle": false,
+   "volumen": 0.85,
+   "duracion": 9.214,
+   "uso": "Nodo conquistado / final de frontera",
+   "descripcion": "Fanfarria triunfal"
+  },
+  "h22_mapa_valle": {
+   "archivo": "musica/h22_mapa_valle",
+   "hito": "H2.2",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 40.0,
+   "uso": "Pantalla Mundo: mapa vertical del Valle de Jade",
+   "descripcion": "Re mayor, arpa, flauta y cuerno lejano"
+  },
+  "h22_refugio_base": {
+   "archivo": "musica/h22_refugio_base",
+   "hito": "H2.2",
+   "bucle": true,
+   "volumen": 0.7,
+   "duracion": 32.727,
+   "uso": "Pantalla Refugio (base con edificios)",
+   "descripcion": "Vals 3/4 de laúd y flauta, forja a lo lejos"
+  },
+  "h22_ruinas_niebla": {
+   "archivo": "musica/h22_ruinas_niebla",
+   "hito": "H2.2",
+   "bucle": true,
+   "volumen": 0.65,
+   "duracion": 46.452,
+   "uso": "Ruinas de Niebla (evento del sello)",
+   "descripcion": "Coro, celesta dispersa, dron grave"
+  },
+  "h22_fortin_ceniza": {
+   "archivo": "musica/h22_fortin_ceniza",
+   "hito": "H2.2",
+   "bucle": true,
+   "volumen": 0.85,
+   "duracion": 29.091,
+   "uso": "Jefe: señor del Fortín de Ceniza",
+   "descripcion": "Mi menor, coro, timbales y brasas"
+  },
+  "h22_region_liberada": {
+   "archivo": "musica/h22_region_liberada",
+   "hito": "H2.2",
+   "bucle": false,
+   "volumen": 0.85,
+   "duracion": 14.632,
+   "uso": "Victoria en el Fortín: región liberada",
+   "descripcion": "Cuerno y fanfarria con coro"
+  },
+  "h22_evento_descubierto": {
+   "archivo": "musica/h22_evento_descubierto",
+   "hito": "H2.2",
+   "bucle": false,
+   "volumen": 0.75,
+   "duracion": 8.821,
+   "uso": "Llegada a un evento o lugar nuevo",
+   "descripcion": "Toque breve de celesta"
+  }
+ },
+ "ambiente": {
+  "lluvia": {
+   "archivo": "ambiente/lluvia",
+   "hito": "H1",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 20.0,
+   "descripcion": "Lluvia suave nocturna (título, refugio, mundo)"
+  },
+  "hoguera": {
+   "archivo": "ambiente/hoguera",
+   "hito": "H1",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 20.0,
+   "descripcion": "Crepitar de hoguera (campamento fundado)"
+  },
+  "viento_bosque": {
+   "archivo": "ambiente/viento_bosque",
+   "hito": "H2",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 20.0,
+   "descripcion": "Bosque con viento y búho lejano"
+  },
+  "cueva_goteo": {
+   "archivo": "ambiente/cueva_goteo",
+   "hito": "H2",
+   "bucle": true,
+   "volumen": 0.8,
+   "duracion": 20.0,
+   "descripcion": "Cueva con goteo"
+  }
+ },
+ "efectos": {
+  "arc": {
+   "archivo": "efectos/arc",
+   "hito": "H1",
+   "duracion": 0.6,
+   "descripcion": "Arco de tormenta: zumbido y chispas"
+  },
+  "arrow": {
+   "archivo": "efectos/arrow",
+   "hito": "H2+",
+   "duracion": 0.45,
+   "descripcion": "Flecha (exploradora, H2)"
+  },
+  "bell_alarm": {
+   "archivo": "efectos/bell_alarm",
+   "hito": "H2+",
+   "duracion": 2.5,
+   "descripcion": "Campana de alarma (asedio, H3)"
+  },
+  "brazier_ignite": {
+   "archivo": "efectos/brazier_ignite",
+   "hito": "H2+",
+   "duracion": 1.4,
+   "descripcion": "Brasero que se enciende (F04)"
+  },
+  "build": {
+   "archivo": "efectos/build",
+   "hito": "H1",
+   "duracion": 1.6,
+   "descripcion": "Construir (fundación)"
+  },
+  "clash": {
+   "archivo": "efectos/clash",
+   "hito": "H1",
+   "duracion": 0.7,
+   "descripcion": "Choque de lanzas y escudos (muro)"
+  },
+  "coin": {
+   "archivo": "efectos/coin",
+   "hito": "H1",
+   "duracion": 0.5,
+   "descripcion": "Monedas"
+  },
+  "critical": {
+   "archivo": "efectos/critical",
+   "hito": "H1",
+   "duracion": 0.6,
+   "descripcion": "Impacto fuerte"
+  },
+  "defeat": {
+   "archivo": "efectos/defeat",
+   "hito": "H1",
+   "duracion": 1.6,
+   "descripcion": "Caída del grupo"
+  },
+  "door_open": {
+   "archivo": "efectos/door_open",
+   "hito": "H1",
+   "duracion": 1.3,
+   "descripcion": "Puerta de madera que se abre"
+  },
+  "enemy_fall": {
+   "archivo": "efectos/enemy_fall",
+   "hito": "H1",
+   "duracion": 0.8,
+   "descripcion": "Enemigo derribado"
+  },
+  "explosion": {
+   "archivo": "efectos/explosion",
+   "hito": "H2+",
+   "duracion": 2.0,
+   "descripcion": "Explosión de máquina (F10)"
+  },
+  "flee": {
+   "archivo": "efectos/flee",
+   "hito": "H1",
+   "duracion": 0.6,
+   "descripcion": "Huida"
+  },
+  "gate_heavy": {
+   "archivo": "efectos/gate_heavy",
+   "hito": "H2+",
+   "duracion": 1.6,
+   "descripcion": "Portón pesado / muralla (F07)"
+  },
+  "growl_orc": {
+   "archivo": "efectos/growl_orc",
+   "hito": "H2+",
+   "duracion": 0.9,
+   "descripcion": "Gruñido de orco (H2)"
+  },
+  "guard": {
+   "archivo": "efectos/guard",
+   "hito": "H1",
+   "duracion": 0.35,
+   "descripcion": "Ponerse en guardia"
+  },
+  "hammer_anvil": {
+   "archivo": "efectos/hammer_anvil",
+   "hito": "H2+",
+   "duracion": 0.8,
+   "descripcion": "Martillo y yunque (herrería, H2)"
+  },
+  "heal": {
+   "archivo": "efectos/heal",
+   "hito": "H1",
+   "duracion": 1.0,
+   "descripcion": "Curación / poción"
+  },
+  "hit": {
+   "archivo": "efectos/hit",
+   "hito": "H1",
+   "duracion": 0.3,
+   "descripcion": "Impacto básico"
+  },
+  "horn": {
+   "archivo": "efectos/horn",
+   "hito": "H1",
+   "duracion": 2.6,
+   "descripcion": "Cuerno distante (cierre)"
+  },
+  "item_pickup": {
+   "archivo": "efectos/item_pickup",
+   "hito": "H1",
+   "duracion": 0.35,
+   "descripcion": "Recoger objeto"
+  },
+  "jade_seal": {
+   "archivo": "efectos/jade_seal",
+   "hito": "H2+",
+   "duracion": 3.0,
+   "descripcion": "Sello de jade de la abadía (H5)"
+  },
+  "knock": {
+   "archivo": "efectos/knock",
+   "hito": "H1",
+   "duracion": 0.5,
+   "descripcion": "Golpe seco en la puerta de la abadía"
+  },
+  "knockLow": {
+   "archivo": "efectos/knockLow",
+   "hito": "H1",
+   "duracion": 2.2,
+   "descripcion": "Golpe grave con eco (tercer golpe)"
+  },
+  "level_up": {
+   "archivo": "efectos/level_up",
+   "hito": "H2+",
+   "duracion": 1.4,
+   "descripcion": "Subida de nivel (H2)"
+  },
+  "magic_jade": {
+   "archivo": "efectos/magic_jade",
+   "hito": "H2+",
+   "duracion": 1.6,
+   "descripcion": "Hechizo de jade"
+  },
+  "rat_squeak": {
+   "archivo": "efectos/rat_squeak",
+   "hito": "H2+",
+   "duracion": 0.4,
+   "descripcion": "Chillidos de rata (F12)"
+  },
+  "save": {
+   "archivo": "efectos/save",
+   "hito": "H1",
+   "duracion": 0.9,
+   "descripcion": "Partida guardada"
+  },
+  "shield_block": {
+   "archivo": "efectos/shield_block",
+   "hito": "H1",
+   "duracion": 0.45,
+   "descripcion": "Bloqueo con escudo de madera"
+  },
+  "spectre_wail": {
+   "archivo": "efectos/spectre_wail",
+   "hito": "H2+",
+   "duracion": 2.0,
+   "descripcion": "Lamento de espectro (F04)"
+  },
+  "step": {
+   "archivo": "efectos/step",
+   "hito": "H1",
+   "duracion": 0.09,
+   "descripcion": "Paso en barro (sustituye al sintetizado)"
+  },
+  "step_grass": {
+   "archivo": "efectos/step_grass",
+   "hito": "H1",
+   "duracion": 0.15,
+   "descripcion": "Paso en hierba"
+  },
+  "step_stone": {
+   "archivo": "efectos/step_stone",
+   "hito": "H1",
+   "duracion": 0.08,
+   "descripcion": "Paso en piedra"
+  },
+  "ui": {
+   "archivo": "efectos/ui",
+   "hito": "H1",
+   "duracion": 0.08,
+   "descripcion": "Toque de interfaz genérico"
+  },
+  "ui_cancel": {
+   "archivo": "efectos/ui_cancel",
+   "hito": "H1",
+   "duracion": 0.22,
+   "descripcion": "Cancelar / atrás"
+  },
+  "ui_confirm": {
+   "archivo": "efectos/ui_confirm",
+   "hito": "H1",
+   "duracion": 0.22,
+   "descripcion": "Confirmar"
+  },
+  "ui_error": {
+   "archivo": "efectos/ui_error",
+   "hito": "H1",
+   "duracion": 0.25,
+   "descripcion": "Acción no disponible"
+  },
+  "ui_move": {
+   "archivo": "efectos/ui_move",
+   "hito": "H1",
+   "duracion": 0.05,
+   "descripcion": "Mover selección"
+  },
+  "whistle": {
+   "archivo": "efectos/whistle",
+   "hito": "H1",
+   "duracion": 0.42,
+   "descripcion": "Silbato de hueso del Silbador"
+  },
+  "wing_flap": {
+   "archivo": "efectos/wing_flap",
+   "hito": "H2+",
+   "duracion": 1.0,
+   "descripcion": "Aleteo (movilidad aérea, F06)"
+  },
+  "wood": {
+   "archivo": "efectos/wood",
+   "hito": "H1",
+   "duracion": 0.25,
+   "descripcion": "Golpe de madera (título, carro)"
+  },
+  "formation_shift": {
+   "archivo": "efectos/formation_shift",
+   "hito": "H3",
+   "duracion": 0.9,
+   "descripcion": "Cambio de formación"
+  },
+  "reserve_swap": {
+   "archivo": "efectos/reserve_swap",
+   "hito": "H3",
+   "duracion": 0.6,
+   "descripcion": "Relevo de reserva"
+  },
+  "initiative_tick": {
+   "archivo": "efectos/initiative_tick",
+   "hito": "H3",
+   "duracion": 0.06,
+   "descripcion": "Avance de iniciativa"
+  },
+  "speed_toggle": {
+   "archivo": "efectos/speed_toggle",
+   "hito": "H3",
+   "duracion": 0.2,
+   "descripcion": "Velocidad doble"
+  },
+  "skill_ready": {
+   "archivo": "efectos/skill_ready",
+   "hito": "H3",
+   "duracion": 0.8,
+   "descripcion": "Habilidad lista"
+  },
+  "celestial_strike": {
+   "archivo": "efectos/celestial_strike",
+   "hito": "H3",
+   "duracion": 2.2,
+   "descripcion": "Rayo celestial (F06)"
+  },
+  "seer_chant": {
+   "archivo": "efectos/seer_chant",
+   "hito": "H3",
+   "duracion": 2.2,
+   "descripcion": "Cántico del Vidente Gris"
+  },
+  "machine_steam": {
+   "archivo": "efectos/machine_steam",
+   "hito": "H3",
+   "duracion": 1.6,
+   "descripcion": "Máquina con vapor (F10)"
+  },
+  "rat_swarm": {
+   "archivo": "efectos/rat_swarm",
+   "hito": "H3",
+   "duracion": 2.0,
+   "descripcion": "Enjambre de ratas (F09, F12)"
+  },
+  "sapper_dig": {
+   "archivo": "efectos/sapper_dig",
+   "hito": "H3",
+   "duracion": 1.2,
+   "descripcion": "Zapador cavando"
+  },
+  "ogre_roar": {
+   "archivo": "efectos/ogre_roar",
+   "hito": "H3",
+   "duracion": 1.4,
+   "descripcion": "Rugido de ogro"
+  },
+  "mount_gallop": {
+   "archivo": "efectos/mount_gallop",
+   "hito": "H4",
+   "duracion": 1.6,
+   "descripcion": "Galope de montura"
+  },
+  "mount_neigh": {
+   "archivo": "efectos/mount_neigh",
+   "hito": "H4",
+   "duracion": 1.3,
+   "descripcion": "Relincho"
+  },
+  "page_turn": {
+   "archivo": "efectos/page_turn",
+   "hito": "H3",
+   "duracion": 0.4,
+   "descripcion": "Pasar página (biblioteca, diario)"
+  },
+  "quill_write": {
+   "archivo": "efectos/quill_write",
+   "hito": "H3",
+   "duracion": 0.8,
+   "descripcion": "Pluma escribiendo"
+  },
+  "trophy_place": {
+   "archivo": "efectos/trophy_place",
+   "hito": "H4",
+   "duracion": 1.2,
+   "descripcion": "Colocar trofeo"
+  },
+  "world_turn": {
+   "archivo": "efectos/world_turn",
+   "hito": "H4",
+   "duracion": 3.5,
+   "descripcion": "Avance del turno mundial (gong)"
+  },
+  "attack_warning": {
+   "archivo": "efectos/attack_warning",
+   "hito": "H3",
+   "duracion": 1.8,
+   "descripcion": "Aviso de ataque (cuerno)"
+  },
+  "res_gold": {
+   "archivo": "efectos/res_gold",
+   "hito": "H4",
+   "duracion": 0.6,
+   "descripcion": "Recurso: oro"
+  },
+  "res_wood": {
+   "archivo": "efectos/res_wood",
+   "hito": "H4",
+   "duracion": 0.5,
+   "descripcion": "Recurso: madera"
+  },
+  "res_iron": {
+   "archivo": "efectos/res_iron",
+   "hito": "H4",
+   "duracion": 0.7,
+   "descripcion": "Recurso: hierro"
+  },
+  "res_essence": {
+   "archivo": "efectos/res_essence",
+   "hito": "H4",
+   "duracion": 1.2,
+   "descripcion": "Recurso: esencia"
+  },
+  "garrison_build": {
+   "archivo": "efectos/garrison_build",
+   "hito": "H4",
+   "duracion": 1.6,
+   "descripcion": "Construir guarnición"
+  },
+  "banner_raise": {
+   "archivo": "efectos/banner_raise",
+   "hito": "H4",
+   "duracion": 1.2,
+   "descripcion": "Izar estandarte"
+  },
+  "portal_open": {
+   "archivo": "efectos/portal_open",
+   "hito": "H4",
+   "duracion": 2.5,
+   "descripcion": "Portal que se abre"
+  },
+  "crowd_cheer": {
+   "archivo": "efectos/crowd_cheer",
+   "hito": "H4",
+   "duracion": 2.0,
+   "descripcion": "Vítores (taberna, victoria)"
+  },
+  "map_node_tap": {
+   "archivo": "efectos/map_node_tap",
+   "hito": "H2.2",
+   "duracion": 0.3,
+   "descripcion": "Tocar un lugar del mapa"
+  },
+  "map_node_locked": {
+   "archivo": "efectos/map_node_locked",
+   "hito": "H2.2",
+   "duracion": 0.35,
+   "descripcion": "Lugar cerrado (falta requisito)"
+  },
+  "map_route_set": {
+   "archivo": "efectos/map_route_set",
+   "hito": "H2.2",
+   "duracion": 0.7,
+   "descripcion": "Ruta trazada"
+  },
+  "map_travel": {
+   "archivo": "efectos/map_travel",
+   "hito": "H2.2",
+   "duracion": 2.4,
+   "descripcion": "Marcha por el mapa (2,4 s, repetible)"
+  },
+  "map_arrive": {
+   "archivo": "efectos/map_arrive",
+   "hito": "H2.2",
+   "duracion": 1.0,
+   "descripcion": "Llegada al destino"
+  },
+  "nav_tab": {
+   "archivo": "efectos/nav_tab",
+   "hito": "H2.2",
+   "duracion": 0.12,
+   "descripcion": "Barra inferior: Refugio, Mundo, Ejército, Diario"
+  },
+  "building_open": {
+   "archivo": "efectos/building_open",
+   "hito": "H2.2",
+   "duracion": 0.6,
+   "descripcion": "Abrir un edificio del Refugio"
+  },
+  "chest_open": {
+   "archivo": "efectos/chest_open",
+   "hito": "H2.2",
+   "duracion": 1.0,
+   "descripcion": "Abrir cofre o botín"
+  },
+  "regiment_casualty": {
+   "archivo": "efectos/regiment_casualty",
+   "hito": "H2.2",
+   "duracion": 0.6,
+   "descripcion": "Baja en un regimiento (×N baja)"
+  },
+  "regiment_wiped": {
+   "archivo": "efectos/regiment_wiped",
+   "hito": "H2.2",
+   "duracion": 1.4,
+   "descripcion": "Regimiento eliminado"
+  },
+  "regiment_reinforce": {
+   "archivo": "efectos/regiment_reinforce",
+   "hito": "H2.2",
+   "duracion": 1.3,
+   "descripcion": "Refuerzos (×N sube)"
+  },
+  "regiment_count_tick": {
+   "archivo": "efectos/regiment_count_tick",
+   "hito": "H2.2",
+   "duracion": 0.05,
+   "descripcion": "Tic del contador al cambiar"
+  },
+  "recruit_pay": {
+   "archivo": "efectos/recruit_pay",
+   "hito": "H2.2",
+   "duracion": 0.7,
+   "descripcion": "Pagar refuerzos en el cuartel"
+  },
+  "last_survivor": {
+   "archivo": "efectos/last_survivor",
+   "hito": "H2.2",
+   "duracion": 1.2,
+   "descripcion": "Último superviviente (latido)"
+  },
+  "axe_swing": {
+   "archivo": "efectos/axe_swing",
+   "hito": "H2.2",
+   "duracion": 0.3,
+   "descripcion": "Tajo de hacha de Imrion"
+  },
+  "axe_hit": {
+   "archivo": "efectos/axe_hit",
+   "hito": "H2.2",
+   "duracion": 0.45,
+   "descripcion": "Impacto de hacha"
+  },
+  "axe_double": {
+   "archivo": "efectos/axe_double",
+   "hito": "H2.2",
+   "duracion": 0.7,
+   "descripcion": "Golpe doble de las dos hachas"
+  },
+  "seal_decipher": {
+   "archivo": "efectos/seal_decipher",
+   "hito": "H2.2",
+   "duracion": 2.4,
+   "descripcion": "Descifrar el sello (Ruinas)"
+  },
+  "forge_upgrade": {
+   "archivo": "efectos/forge_upgrade",
+   "hito": "H2.2",
+   "duracion": 1.6,
+   "descripcion": "Mejora de las hachas en la forja (cobre)"
+  },
+  "fire_lord": {
+   "archivo": "efectos/fire_lord",
+   "hito": "H2.2",
+   "duracion": 1.8,
+   "descripcion": "Ataque de fuego del señor del fortín"
+  },
+  "free_heal": {
+   "archivo": "efectos/free_heal",
+   "hito": "H2.2",
+   "duracion": 1.2,
+   "descripcion": "Curación gratuita al entrar al Refugio"
+  }
+ },
+ "h22_escenas": {
+  "refugio": {
+   "musica": "h22_refugio_base",
+   "ambiente": "hoguera",
+   "nota": "al entrar: free_heal si hubo curación"
+  },
+  "mundo": {
+   "musica": "h22_mapa_valle",
+   "ambiente": "viento_bosque",
+   "nota": "toque: map_node_tap / map_node_locked; viaje: map_route_set + map_travel en bucle; llegada: map_arrive"
+  },
+  "ejercito": {
+   "musica": "(mantener la anterior)",
+   "nota": "nav_tab; recruit_pay + regiment_reinforce al reforzar"
+  },
+  "diario": {
+   "musica": "(mantener la anterior)",
+   "nota": "nav_tab; page_turn al abrir"
+  },
+  "town": {
+   "musica": "h2_aldea_mercado",
+   "ambiente": null,
+   "nota": "posada: h4_taberna opcional"
+  },
+  "forest": {
+   "musica": "h1_combate",
+   "ambiente": "lluvia",
+   "nota": "bosque lluvioso; combate de la caravana"
+  },
+  "bridge": {
+   "musica": "h2_combate_orcos",
+   "ambiente": "viento_bosque",
+   "nota": "batalla del paso (orcos)"
+  },
+  "mine": {
+   "musica": "h2_cueva_subsuelo",
+   "combate": "h3_combate_formacion",
+   "ambiente": "cueva_goteo",
+   "nota": "tras vencer: forge_upgrade en el Refugio"
+  },
+  "ruin": {
+   "musica": "h22_ruinas_niebla",
+   "ambiente": "viento_bosque",
+   "nota": "llegada: h22_evento_descubierto; sello: seal_decipher"
+  },
+  "fort": {
+   "musica": "h22_fortin_ceniza",
+   "ambiente": "hoguera",
+   "nota": "victoria: h22_region_liberada"
+  },
+  "combate_regimientos": {
+   "nota": "regiment_casualty por cada baja (con regiment_count_tick si bajan varios), regiment_wiped si cae el último, last_survivor al quedar ×1, axe_swing/axe_hit/axe_double para Imrion"
+  }
+ }
+}

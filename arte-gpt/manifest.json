@@ -1,0 +1,7365 @@
+{
+ "version": "2026-12-21",
+ "estado": "borrador de ChatGPT, sin aprobar (09_RECURSOS_APROBADOS vacío)",
+ "origen": "Drive 05_ARTE (G03–G08)",
+ "acuerdo": "Anclajes 0–1 desde la esquina superior izquierda. Hojas leídas por filas desde 0. Pasos de animación = [fotograma, ms de ese paso].",
+ "calidades": {
+  "hd": "celdas de 384 y fondos de 1080 de ancho",
+  "medio": "celdas de 192 y fondos de 720 de ancho (Android calidad media)"
+ },
+ "nombres": {
+  "imrion": "Imrion",
+  "vindicador": "Vindicador",
+  "liberador": "Liberador",
+  "inculpador": "Inculpador",
+  "vigilor": "Vigilor",
+  "fulminator": "Fulminator",
+  "dracotormenta": "Dracotormenta",
+  "vidente_gris": "Vidente Gris",
+  "globadier": "Globadier",
+  "rata_clan": "Rata de Clan",
+  "jezzail": "Jezzail",
+  "alimana": "Alimaña",
+  "rataogor": "Rataogor",
+  "amerratadora": "Amerratadora"
+ },
+ "assets": [
+  {
+   "id": "imrion",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Imrion",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 3,
+   "filas": 6,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       470
+      ],
+      [
+       1,
+       430
+      ],
+      [
+       0,
+       370
+      ],
+      [
+       1,
+       530
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       0,
+       150
+      ],
+      [
+       2,
+       230
+      ],
+      [
+       3,
+       100
+      ],
+      [
+       4,
+       140
+      ],
+      [
+       5,
+       150
+      ],
+      [
+       1,
+       130
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 480
+    },
+    "defensa": {
+     "pasos": [
+      [
+       0,
+       180
+      ],
+      [
+       6,
+       140
+      ],
+      [
+       7,
+       520
+      ],
+      [
+       6,
+       180
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1300,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       8,
+       160
+      ],
+      [
+       1,
+       240
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       0,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       280
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       0,
+       200
+      ],
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       760
+      ],
+      [
+       14,
+       620
+      ]
+     ],
+     "totalMs": 1900,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       8,
+       160
+      ],
+      [
+       15,
+       320
+      ],
+      [
+       16,
+       440
+      ],
+      [
+       17,
+       940
+      ]
+     ],
+     "totalMs": 2100,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Siete-movimientos.zip",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/unidades/hd/imrion.webp",
+   "widthPx": 1152,
+   "heightPx": 2304,
+   "calidad": "hd",
+   "bytes": 558424
+  },
+  {
+   "id": "imrion",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Imrion",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 3,
+   "filas": 6,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       470
+      ],
+      [
+       1,
+       430
+      ],
+      [
+       0,
+       370
+      ],
+      [
+       1,
+       530
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       0,
+       150
+      ],
+      [
+       2,
+       230
+      ],
+      [
+       3,
+       100
+      ],
+      [
+       4,
+       140
+      ],
+      [
+       5,
+       150
+      ],
+      [
+       1,
+       130
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 480
+    },
+    "defensa": {
+     "pasos": [
+      [
+       0,
+       180
+      ],
+      [
+       6,
+       140
+      ],
+      [
+       7,
+       520
+      ],
+      [
+       6,
+       180
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1300,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       8,
+       160
+      ],
+      [
+       1,
+       240
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       0,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       280
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       0,
+       200
+      ],
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       760
+      ],
+      [
+       14,
+       620
+      ]
+     ],
+     "totalMs": 1900,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       8,
+       160
+      ],
+      [
+       15,
+       320
+      ],
+      [
+       16,
+       440
+      ],
+      [
+       17,
+       940
+      ]
+     ],
+     "totalMs": 2100,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Siete-movimientos.zip",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/imrion.webp",
+   "widthPx": 576,
+   "heightPx": 1152,
+   "calidad": "medio",
+   "bytes": 177884
+  },
+  {
+   "id": "imrion_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/imrion.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 22866
+  },
+  {
+   "id": "imrion_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/imrion.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 8584
+  },
+  {
+   "id": "vindicador",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Vindicador",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 3,
+   "filas": 6,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       470
+      ],
+      [
+       1,
+       430
+      ],
+      [
+       0,
+       370
+      ],
+      [
+       1,
+       530
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       0,
+       150
+      ],
+      [
+       2,
+       230
+      ],
+      [
+       3,
+       100
+      ],
+      [
+       4,
+       140
+      ],
+      [
+       5,
+       150
+      ],
+      [
+       1,
+       130
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 480
+    },
+    "defensa": {
+     "pasos": [
+      [
+       0,
+       180
+      ],
+      [
+       6,
+       140
+      ],
+      [
+       7,
+       520
+      ],
+      [
+       6,
+       180
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1300,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       8,
+       160
+      ],
+      [
+       1,
+       240
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       0,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       280
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       0,
+       200
+      ],
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       760
+      ],
+      [
+       14,
+       620
+      ]
+     ],
+     "totalMs": 1900,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       8,
+       160
+      ],
+      [
+       15,
+       320
+      ],
+      [
+       16,
+       440
+      ],
+      [
+       17,
+       940
+      ]
+     ],
+     "totalMs": 2100,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Siete-movimientos.zip",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/unidades/hd/vindicador.webp",
+   "widthPx": 1152,
+   "heightPx": 2304,
+   "calidad": "hd",
+   "bytes": 528274
+  },
+  {
+   "id": "vindicador",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Vindicador",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 3,
+   "filas": 6,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       470
+      ],
+      [
+       1,
+       430
+      ],
+      [
+       0,
+       370
+      ],
+      [
+       1,
+       530
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       0,
+       150
+      ],
+      [
+       2,
+       230
+      ],
+      [
+       3,
+       100
+      ],
+      [
+       4,
+       140
+      ],
+      [
+       5,
+       150
+      ],
+      [
+       1,
+       130
+      ],
+      [
+       0,
+       300
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 480
+    },
+    "defensa": {
+     "pasos": [
+      [
+       0,
+       180
+      ],
+      [
+       6,
+       140
+      ],
+      [
+       7,
+       520
+      ],
+      [
+       6,
+       180
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1300,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       8,
+       160
+      ],
+      [
+       1,
+       240
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       0,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       280
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       0,
+       200
+      ],
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       760
+      ],
+      [
+       14,
+       620
+      ]
+     ],
+     "totalMs": 1900,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       8,
+       160
+      ],
+      [
+       15,
+       320
+      ],
+      [
+       16,
+       440
+      ],
+      [
+       17,
+       940
+      ]
+     ],
+     "totalMs": 2100,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Siete-movimientos.zip",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/vindicador.webp",
+   "widthPx": 576,
+   "heightPx": 1152,
+   "calidad": "medio",
+   "bytes": 164298
+  },
+  {
+   "id": "vindicador_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/vindicador.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 32704
+  },
+  {
+   "id": "vindicador_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/vindicador.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 11762
+  },
+  {
+   "id": "liberador",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Liberador",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       480
+      ],
+      [
+       1,
+       440
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1280,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Trio-Combate.zip",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/unidades/hd/liberador.webp",
+   "widthPx": 1536,
+   "heightPx": 1536,
+   "calidad": "hd",
+   "bytes": 450846
+  },
+  {
+   "id": "liberador",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Liberador",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       480
+      ],
+      [
+       1,
+       440
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1280,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Trio-Combate.zip",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/liberador.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 163446
+  },
+  {
+   "id": "liberador_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/liberador.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 27504
+  },
+  {
+   "id": "liberador_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/liberador.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 11354
+  },
+  {
+   "id": "inculpador",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Inculpador",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       480
+      ],
+      [
+       1,
+       440
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1280,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Trio-Combate.zip",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/unidades/hd/inculpador.webp",
+   "widthPx": 1536,
+   "heightPx": 1536,
+   "calidad": "hd",
+   "bytes": 473558
+  },
+  {
+   "id": "inculpador",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Inculpador",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       480
+      ],
+      [
+       1,
+       440
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1280,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Trio-Combate.zip",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/inculpador.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 177208
+  },
+  {
+   "id": "inculpador_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/inculpador.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 28502
+  },
+  {
+   "id": "inculpador_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/inculpador.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 10582
+  },
+  {
+   "id": "vigilor",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Vigilor",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       480
+      ],
+      [
+       1,
+       440
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1280,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Trio-Combate.zip",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/unidades/hd/vigilor.webp",
+   "widthPx": 1536,
+   "heightPx": 1536,
+   "calidad": "hd",
+   "bytes": 520400
+  },
+  {
+   "id": "vigilor",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Vigilor",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       480
+      ],
+      [
+       1,
+       440
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1280,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Trio-Combate.zip",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/vigilor.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 184182
+  },
+  {
+   "id": "vigilor_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/vigilor.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 29228
+  },
+  {
+   "id": "vigilor_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/vigilor.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 11718
+  },
+  {
+   "id": "fulminator",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Fulminator",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       0,
+       240
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       2,
+       120
+      ]
+     ],
+     "totalMs": 1360,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Monturas.zip",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/unidades/hd/fulminator.webp",
+   "widthPx": 1536,
+   "heightPx": 1536,
+   "calidad": "hd",
+   "bytes": 435024
+  },
+  {
+   "id": "fulminator",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Fulminator",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       0,
+       240
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       2,
+       120
+      ]
+     ],
+     "totalMs": 1360,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Monturas.zip",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/fulminator.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 168156
+  },
+  {
+   "id": "fulminator_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/fulminator.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 28978
+  },
+  {
+   "id": "fulminator_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/fulminator.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 10486
+  },
+  {
+   "id": "dracotormenta",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Dracotormenta",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       0,
+       240
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       2,
+       120
+      ]
+     ],
+     "totalMs": 1360,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Monturas.zip",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/unidades/hd/dracotormenta.webp",
+   "widthPx": 1536,
+   "heightPx": 1536,
+   "calidad": "hd",
+   "bytes": 572532
+  },
+  {
+   "id": "dracotormenta",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "aliado",
+   "nombre": "Dracotormenta",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       240
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       0,
+       240
+      ],
+      [
+       2,
+       120
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       2,
+       120
+      ]
+     ],
+     "totalMs": 1360,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       240
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       640
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       160
+      ]
+     ],
+     "totalMs": 1160,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       240
+      ]
+     ],
+     "totalMs": 880,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       320
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       320
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 600
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       400
+      ]
+     ],
+     "totalMs": 1520,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       160
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1080
+      ]
+     ],
+     "totalMs": 1720,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html + G03-Monturas.zip",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/dracotormenta.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 203972
+  },
+  {
+   "id": "dracotormenta_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/dracotormenta.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 36184
+  },
+  {
+   "id": "dracotormenta_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "aliado",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/dracotormenta.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 12478
+  },
+  {
+   "id": "vidente_gris",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Vidente Gris",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/vidente_gris.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 163926
+  },
+  {
+   "id": "vidente_gris_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/vidente_gris.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 29054
+  },
+  {
+   "id": "vidente_gris_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/vidente_gris.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 11446
+  },
+  {
+   "id": "globadier",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Globadier",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/globadier.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 166168
+  },
+  {
+   "id": "globadier_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/globadier.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 27554
+  },
+  {
+   "id": "globadier_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/globadier.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 11330
+  },
+  {
+   "id": "rata_clan",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Rata de Clan",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/rata_clan.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 121286
+  },
+  {
+   "id": "rata_clan_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/rata_clan.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 23626
+  },
+  {
+   "id": "rata_clan_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/rata_clan.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 9708
+  },
+  {
+   "id": "jezzail",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Jezzail",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       160
+      ],
+      [
+       3,
+       360
+      ],
+      [
+       4,
+       80
+      ],
+      [
+       5,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 520
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/jezzail.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 156122
+  },
+  {
+   "id": "jezzail_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/jezzail.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 23194
+  },
+  {
+   "id": "jezzail_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/jezzail.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 9798
+  },
+  {
+   "id": "alimana",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Alimaña",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       200
+      ],
+      [
+       4,
+       120
+      ],
+      [
+       5,
+       240
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       280
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 400
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/alimana.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 130350
+  },
+  {
+   "id": "alimana_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/alimana.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 26960
+  },
+  {
+   "id": "alimana_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/alimana.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 10444
+  },
+  {
+   "id": "rataogor",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Rataogor",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       200
+      ],
+      [
+       3,
+       360
+      ],
+      [
+       4,
+       160
+      ],
+      [
+       5,
+       280
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 560
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       280
+      ],
+      [
+       9,
+       400
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       11,
+       360
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       320
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 680
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/rataogor.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 166322
+  },
+  {
+   "id": "rataogor_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/rataogor.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 23558
+  },
+  {
+   "id": "rataogor_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/rataogor.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 9862
+  },
+  {
+   "id": "amerratadora",
+   "tipo": "hoja",
+   "layer": "actores",
+   "bando": "enemigo",
+   "nombre": "Amerratadora",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "reposo": {
+     "pasos": [
+      [
+       0,
+       440
+      ],
+      [
+       1,
+       400
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": true,
+     "mantenerUltimo": false,
+     "volverAReposo": false
+    },
+    "ataque": {
+     "pasos": [
+      [
+       2,
+       120
+      ],
+      [
+       3,
+       160
+      ],
+      [
+       4,
+       80
+      ],
+      [
+       5,
+       80
+      ],
+      [
+       4,
+       80
+      ],
+      [
+       5,
+       80
+      ],
+      [
+       4,
+       80
+      ],
+      [
+       5,
+       160
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 280
+    },
+    "defensa": {
+     "pasos": [
+      [
+       1,
+       160
+      ],
+      [
+       6,
+       680
+      ],
+      [
+       1,
+       160
+      ],
+      [
+       0,
+       200
+      ]
+     ],
+     "totalMs": 1200,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "impacto": {
+     "pasos": [
+      [
+       7,
+       240
+      ],
+      [
+       6,
+       200
+      ],
+      [
+       1,
+       200
+      ],
+      [
+       0,
+       360
+      ]
+     ],
+     "totalMs": 1000,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true
+    },
+    "especial": {
+     "pasos": [
+      [
+       8,
+       240
+      ],
+      [
+       9,
+       280
+      ],
+      [
+       10,
+       120
+      ],
+      [
+       11,
+       120
+      ],
+      [
+       10,
+       120
+      ],
+      [
+       11,
+       120
+      ],
+      [
+       10,
+       120
+      ],
+      [
+       11,
+       280
+      ],
+      [
+       0,
+       400
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": false,
+     "volverAReposo": true,
+     "contactoMs": 520
+    },
+    "victoria": {
+     "pasos": [
+      [
+       12,
+       320
+      ],
+      [
+       13,
+       800
+      ],
+      [
+       12,
+       480
+      ]
+     ],
+     "totalMs": 1600,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    },
+    "derrota": {
+     "pasos": [
+      [
+       7,
+       200
+      ],
+      [
+       14,
+       480
+      ],
+      [
+       15,
+       1120
+      ]
+     ],
+     "totalMs": 1800,
+     "repetir": false,
+     "mantenerUltimo": true,
+     "volverAReposo": false
+    }
+   },
+   "origen": "05_ARTE G08-Combate.html",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/unidades/medio/amerratadora.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 173236
+  },
+  {
+   "id": "amerratadora_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/hd/amerratadora.webp",
+   "widthPx": 256,
+   "heightPx": 256,
+   "calidad": "hd",
+   "bytes": 21728
+  },
+  {
+   "id": "amerratadora_retrato",
+   "tipo": "retrato",
+   "layer": "interfaz",
+   "bando": "enemigo",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "nota": "recorte automático del fotograma 0",
+   "file": "retratos/medio/amerratadora.webp",
+   "widthPx": 128,
+   "heightPx": 128,
+   "calidad": "medio",
+   "bytes": 8952
+  },
+  {
+   "id": "imrion_fx",
+   "tipo": "hoja",
+   "layer": "efectos",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "especial": {
+     "pasos": [
+      [
+       0,
+       40
+      ],
+      [
+       1,
+       40
+      ],
+      [
+       2,
+       40
+      ],
+      [
+       3,
+       40
+      ],
+      [
+       4,
+       40
+      ],
+      [
+       5,
+       40
+      ],
+      [
+       6,
+       40
+      ],
+      [
+       7,
+       40
+      ],
+      [
+       8,
+       40
+      ],
+      [
+       9,
+       40
+      ],
+      [
+       10,
+       40
+      ],
+      [
+       11,
+       40
+      ],
+      [
+       12,
+       40
+      ],
+      [
+       13,
+       40
+      ],
+      [
+       14,
+       40
+      ],
+      [
+       15,
+       40
+      ]
+     ],
+     "totalMs": 640,
+     "inicioMs": 600,
+     "repetir": false,
+     "ocultarAlTerminar": true
+    }
+   },
+   "nota": "Superponer al actor en su misma posición desde 600 ms del especial; Imrion aterriza a 880 ms.",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/fx/hd/imrion_fx.webp",
+   "widthPx": 1536,
+   "heightPx": 1536,
+   "calidad": "hd",
+   "bytes": 99776
+  },
+  {
+   "id": "imrion_fx",
+   "tipo": "hoja",
+   "layer": "efectos",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "especial": {
+     "pasos": [
+      [
+       0,
+       40
+      ],
+      [
+       1,
+       40
+      ],
+      [
+       2,
+       40
+      ],
+      [
+       3,
+       40
+      ],
+      [
+       4,
+       40
+      ],
+      [
+       5,
+       40
+      ],
+      [
+       6,
+       40
+      ],
+      [
+       7,
+       40
+      ],
+      [
+       8,
+       40
+      ],
+      [
+       9,
+       40
+      ],
+      [
+       10,
+       40
+      ],
+      [
+       11,
+       40
+      ],
+      [
+       12,
+       40
+      ],
+      [
+       13,
+       40
+      ],
+      [
+       14,
+       40
+      ],
+      [
+       15,
+       40
+      ]
+     ],
+     "totalMs": 640,
+     "inicioMs": 600,
+     "repetir": false,
+     "ocultarAlTerminar": true
+    }
+   },
+   "nota": "Superponer al actor en su misma posición desde 600 ms del especial; Imrion aterriza a 880 ms.",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/fx/medio/imrion_fx.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 58590
+  },
+  {
+   "id": "vindicador_fx",
+   "tipo": "hoja",
+   "layer": "efectos",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "especial": {
+     "pasos": [
+      [
+       0,
+       40
+      ],
+      [
+       1,
+       40
+      ],
+      [
+       2,
+       40
+      ],
+      [
+       3,
+       40
+      ],
+      [
+       4,
+       40
+      ],
+      [
+       5,
+       40
+      ],
+      [
+       6,
+       40
+      ],
+      [
+       7,
+       40
+      ],
+      [
+       8,
+       40
+      ],
+      [
+       9,
+       40
+      ],
+      [
+       10,
+       40
+      ],
+      [
+       11,
+       40
+      ],
+      [
+       12,
+       40
+      ],
+      [
+       13,
+       40
+      ],
+      [
+       14,
+       40
+      ],
+      [
+       15,
+       40
+      ]
+     ],
+     "totalMs": 640,
+     "inicioMs": 600,
+     "repetir": false,
+     "ocultarAlTerminar": true
+    }
+   },
+   "nota": "Superponer al actor en su misma posición desde 600 ms del especial; Imrion aterriza a 880 ms.",
+   "frameW": 384,
+   "frameH": 384,
+   "file": "combate/fx/hd/vindicador_fx.webp",
+   "widthPx": 1536,
+   "heightPx": 1536,
+   "calidad": "hd",
+   "bytes": 78164
+  },
+  {
+   "id": "vindicador_fx",
+   "tipo": "hoja",
+   "layer": "efectos",
+   "anchorX": 0.5,
+   "anchorY": 0.9375,
+   "columnas": 4,
+   "filas": 4,
+   "animaciones": {
+    "especial": {
+     "pasos": [
+      [
+       0,
+       40
+      ],
+      [
+       1,
+       40
+      ],
+      [
+       2,
+       40
+      ],
+      [
+       3,
+       40
+      ],
+      [
+       4,
+       40
+      ],
+      [
+       5,
+       40
+      ],
+      [
+       6,
+       40
+      ],
+      [
+       7,
+       40
+      ],
+      [
+       8,
+       40
+      ],
+      [
+       9,
+       40
+      ],
+      [
+       10,
+       40
+      ],
+      [
+       11,
+       40
+      ],
+      [
+       12,
+       40
+      ],
+      [
+       13,
+       40
+      ],
+      [
+       14,
+       40
+      ],
+      [
+       15,
+       40
+      ]
+     ],
+     "totalMs": 640,
+     "inicioMs": 600,
+     "repetir": false,
+     "ocultarAlTerminar": true
+    }
+   },
+   "nota": "Superponer al actor en su misma posición desde 600 ms del especial; Imrion aterriza a 880 ms.",
+   "frameW": 192,
+   "frameH": 192,
+   "file": "combate/fx/medio/vindicador_fx.webp",
+   "widthPx": 768,
+   "heightPx": 768,
+   "calidad": "medio",
+   "bytes": 49318
+  },
+  {
+   "id": "forest_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "forest",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "origen": "05_ARTE G07-Pinos.html",
+   "file": "combate/fondos/hd/forest.webp",
+   "widthPx": 1080,
+   "heightPx": 1440,
+   "calidad": "hd",
+   "bytes": 364290
+  },
+  {
+   "id": "forest_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "forest",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "origen": "05_ARTE G07-Pinos.html",
+   "file": "combate/fondos/medio/forest.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 224436
+  },
+  {
+   "id": "forest_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "forest",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Pinos.html",
+   "file": "lugares/forest/hd/llegada.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 495292
+  },
+  {
+   "id": "forest_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "forest",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Pinos.html",
+   "file": "lugares/forest/medio/llegada.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 315540
+  },
+  {
+   "id": "bridge_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "bridge",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "origen": "05_ARTE G07-Puente.html",
+   "file": "combate/fondos/hd/bridge.webp",
+   "widthPx": 1080,
+   "heightPx": 1440,
+   "calidad": "hd",
+   "bytes": 321164
+  },
+  {
+   "id": "bridge_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "bridge",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "origen": "05_ARTE G07-Puente.html",
+   "file": "combate/fondos/medio/bridge.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 170350
+  },
+  {
+   "id": "bridge_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "bridge",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Puente.html",
+   "file": "lugares/bridge/hd/llegada.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 494584
+  },
+  {
+   "id": "bridge_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "bridge",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Puente.html",
+   "file": "lugares/bridge/medio/llegada.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 310320
+  },
+  {
+   "id": "mine_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "mine",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "origen": "05_ARTE G07-Mina.html",
+   "file": "combate/fondos/hd/mine.webp",
+   "widthPx": 1080,
+   "heightPx": 1440,
+   "calidad": "hd",
+   "bytes": 285220
+  },
+  {
+   "id": "mine_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "mine",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "origen": "05_ARTE G07-Mina.html",
+   "file": "combate/fondos/medio/mine.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 152090
+  },
+  {
+   "id": "mine_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "mine",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Mina.html",
+   "file": "lugares/mine/hd/llegada.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 402524
+  },
+  {
+   "id": "mine_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "mine",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Mina.html",
+   "file": "lugares/mine/medio/llegada.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 254190
+  },
+  {
+   "id": "mine_forja_hachas",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "mine",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Mina.html",
+   "file": "lugares/mine/hd/forja_hachas.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 386696
+  },
+  {
+   "id": "mine_forja_hachas",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "mine",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Mina.html",
+   "file": "lugares/mine/medio/forja_hachas.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 247156
+  },
+  {
+   "id": "fort_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "fort",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "origen": "05_ARTE G07-Fortin.html",
+   "file": "combate/fondos/hd/fort.webp",
+   "widthPx": 1080,
+   "heightPx": 1440,
+   "calidad": "hd",
+   "bytes": 400476
+  },
+  {
+   "id": "fort_combate",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "fort",
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "ajuste": "cubrir",
+   "zona": "tercio superior: de y=0 a y=floor(0.67*altoCSS); el tercio inferior es de los controles",
+   "origen": "05_ARTE G07-Fortin.html",
+   "file": "combate/fondos/medio/fort.webp",
+   "widthPx": 720,
+   "heightPx": 960,
+   "calidad": "medio",
+   "bytes": 218526
+  },
+  {
+   "id": "fort_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "fort",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Fortin.html",
+   "file": "lugares/fort/hd/llegada.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 548656
+  },
+  {
+   "id": "fort_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "fort",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Fortin.html",
+   "file": "lugares/fort/medio/llegada.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 339388
+  },
+  {
+   "id": "fort_victoria",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "fort",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Fortin.html",
+   "file": "lugares/fort/hd/victoria.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 413120
+  },
+  {
+   "id": "fort_victoria",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "fort",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Fortin.html",
+   "file": "lugares/fort/medio/victoria.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 262630
+  },
+  {
+   "id": "ruin_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "ruin",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Ruinas.html",
+   "file": "lugares/ruin/hd/llegada.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 438054
+  },
+  {
+   "id": "ruin_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "ruin",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Ruinas.html",
+   "file": "lugares/ruin/medio/llegada.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 281536
+  },
+  {
+   "id": "ruin_sello",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "ruin",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Ruinas.html",
+   "file": "lugares/ruin/hd/sello.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 407704
+  },
+  {
+   "id": "ruin_sello",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "ruin",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Ruinas.html",
+   "file": "lugares/ruin/medio/sello.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 259406
+  },
+  {
+   "id": "ruin_sello_roto",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "ruin",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Ruinas.html",
+   "file": "lugares/ruin/hd/sello_roto.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 340316
+  },
+  {
+   "id": "ruin_sello_roto",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "ruin",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Ruinas.html",
+   "file": "lugares/ruin/medio/sello_roto.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 216254
+  },
+  {
+   "id": "town_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "town",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Villalumbre.html",
+   "file": "lugares/town/hd/llegada.webp",
+   "widthPx": 1080,
+   "heightPx": 2400,
+   "calidad": "hd",
+   "bytes": 506908
+  },
+  {
+   "id": "town_llegada",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "town",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Villalumbre.html",
+   "file": "lugares/town/medio/llegada.webp",
+   "widthPx": 720,
+   "heightPx": 1600,
+   "calidad": "medio",
+   "bytes": 326510
+  },
+  {
+   "id": "town_mapa_mini",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "town",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Villalumbre.html",
+   "file": "lugares/town/hd/mapa_mini.webp",
+   "widthPx": 800,
+   "heightPx": 1200,
+   "calidad": "hd",
+   "bytes": 305920
+  },
+  {
+   "id": "town_mapa_mini",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "lugar": "town",
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "ajuste": "cubrir",
+   "origen": "05_ARTE G07-Villalumbre.html",
+   "file": "lugares/town/medio/mapa_mini.webp",
+   "widthPx": 533,
+   "heightPx": 800,
+   "calidad": "medio",
+   "bytes": 144222
+  },
+  {
+   "id": "refugio_fondo",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "file": "refugio/hd/fondo.webp",
+   "widthPx": 910,
+   "heightPx": 1728,
+   "calidad": "hd",
+   "bytes": 421588
+  },
+  {
+   "id": "refugio_fondo",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "file": "refugio/medio/fondo.webp",
+   "widthPx": 607,
+   "heightPx": 1153,
+   "calidad": "medio",
+   "bytes": 212996
+  },
+  {
+   "id": "refugio_conjunto_n1",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 1,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/hd/conjunto/n1.webp",
+   "widthPx": 910,
+   "heightPx": 1727,
+   "calidad": "hd",
+   "bytes": 466704
+  },
+  {
+   "id": "refugio_conjunto_n1",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 1,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/medio/conjunto/n1.webp",
+   "widthPx": 607,
+   "heightPx": 1152,
+   "calidad": "medio",
+   "bytes": 247960
+  },
+  {
+   "id": "refugio_conjunto_n2",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 2,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/hd/conjunto/n2.webp",
+   "widthPx": 910,
+   "heightPx": 1728,
+   "calidad": "hd",
+   "bytes": 471980
+  },
+  {
+   "id": "refugio_conjunto_n2",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 2,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/medio/conjunto/n2.webp",
+   "widthPx": 607,
+   "heightPx": 1153,
+   "calidad": "medio",
+   "bytes": 262102
+  },
+  {
+   "id": "refugio_conjunto_n3",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 3,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/hd/conjunto/n3.webp",
+   "widthPx": 910,
+   "heightPx": 1727,
+   "calidad": "hd",
+   "bytes": 459696
+  },
+  {
+   "id": "refugio_conjunto_n3",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 3,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/medio/conjunto/n3.webp",
+   "widthPx": 607,
+   "heightPx": 1152,
+   "calidad": "medio",
+   "bytes": 252988
+  },
+  {
+   "id": "refugio_conjunto_n4",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 4,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/hd/conjunto/n4.webp",
+   "widthPx": 910,
+   "heightPx": 1728,
+   "calidad": "hd",
+   "bytes": 448676
+  },
+  {
+   "id": "refugio_conjunto_n4",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 4,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/medio/conjunto/n4.webp",
+   "widthPx": 607,
+   "heightPx": 1153,
+   "calidad": "medio",
+   "bytes": 238048
+  },
+  {
+   "id": "refugio_conjunto_n5",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 5,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/hd/conjunto/n5.webp",
+   "widthPx": 910,
+   "heightPx": 1728,
+   "calidad": "hd",
+   "bytes": 550560
+  },
+  {
+   "id": "refugio_conjunto_n5",
+   "tipo": "fondo",
+   "layer": "fondo",
+   "anchorX": 0,
+   "anchorY": 0,
+   "viewBox": [
+    360,
+    684
+   ],
+   "nivel": 5,
+   "nota": "Refugio completo al nivel N (G04), sin edificios separados",
+   "file": "refugio/medio/conjunto/n5.webp",
+   "widthPx": 607,
+   "heightPx": 1153,
+   "calidad": "medio",
+   "bytes": 286932
+  },
+  {
+   "id": "refugio_atalaya_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 82,
+   "worldH": 90.4,
+   "file": "refugio/hd/edificios/atalaya_n1.webp",
+   "widthPx": 361,
+   "heightPx": 398,
+   "calidad": "hd",
+   "bytes": 64544
+  },
+  {
+   "id": "refugio_atalaya_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 82,
+   "worldH": 90.4,
+   "file": "refugio/medio/edificios/atalaya_n1.webp",
+   "widthPx": 180,
+   "heightPx": 199,
+   "calidad": "medio",
+   "bytes": 20454
+  },
+  {
+   "id": "refugio_atalaya_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 70.85,
+   "worldH": 92.8,
+   "file": "refugio/hd/edificios/atalaya_n2.webp",
+   "widthPx": 297,
+   "heightPx": 389,
+   "calidad": "hd",
+   "bytes": 50024
+  },
+  {
+   "id": "refugio_atalaya_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 70.85,
+   "worldH": 92.8,
+   "file": "refugio/medio/edificios/atalaya_n2.webp",
+   "widthPx": 148,
+   "heightPx": 194,
+   "calidad": "medio",
+   "bytes": 16232
+  },
+  {
+   "id": "refugio_atalaya_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 82.6,
+   "worldH": 95.2,
+   "file": "refugio/hd/edificios/atalaya_n3.webp",
+   "widthPx": 341,
+   "heightPx": 393,
+   "calidad": "hd",
+   "bytes": 49578
+  },
+  {
+   "id": "refugio_atalaya_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 82.6,
+   "worldH": 95.2,
+   "file": "refugio/medio/edificios/atalaya_n3.webp",
+   "widthPx": 170,
+   "heightPx": 196,
+   "calidad": "medio",
+   "bytes": 16038
+  },
+  {
+   "id": "refugio_atalaya_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 65.55,
+   "worldH": 97.6,
+   "file": "refugio/hd/edificios/atalaya_n4.webp",
+   "widthPx": 274,
+   "heightPx": 408,
+   "calidad": "hd",
+   "bytes": 50014
+  },
+  {
+   "id": "refugio_atalaya_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 65.55,
+   "worldH": 97.6,
+   "file": "refugio/medio/edificios/atalaya_n4.webp",
+   "widthPx": 137,
+   "heightPx": 204,
+   "calidad": "medio",
+   "bytes": 15750
+  },
+  {
+   "id": "refugio_atalaya_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 72.97,
+   "worldH": 100,
+   "file": "refugio/hd/edificios/atalaya_n5.webp",
+   "widthPx": 297,
+   "heightPx": 407,
+   "calidad": "hd",
+   "bytes": 52626
+  },
+  {
+   "id": "refugio_atalaya_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "atalaya",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 52,
+   "y": 166,
+   "worldW": 72.97,
+   "worldH": 100,
+   "file": "refugio/medio/edificios/atalaya_n5.webp",
+   "widthPx": 148,
+   "heightPx": 203,
+   "calidad": "medio",
+   "bytes": 16646
+  },
+  {
+   "id": "refugio_templo_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 88.59,
+   "worldH": 76.99,
+   "file": "refugio/hd/edificios/templo_n1.webp",
+   "widthPx": 374,
+   "heightPx": 325,
+   "calidad": "hd",
+   "bytes": 53156
+  },
+  {
+   "id": "refugio_templo_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 88.59,
+   "worldH": 76.99,
+   "file": "refugio/medio/edificios/templo_n1.webp",
+   "widthPx": 187,
+   "heightPx": 162,
+   "calidad": "medio",
+   "bytes": 16938
+  },
+  {
+   "id": "refugio_templo_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 90.94,
+   "worldH": 90.94,
+   "file": "refugio/hd/edificios/templo_n2.webp",
+   "widthPx": 324,
+   "heightPx": 324,
+   "calidad": "hd",
+   "bytes": 48364
+  },
+  {
+   "id": "refugio_templo_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 90.94,
+   "worldH": 90.94,
+   "file": "refugio/medio/edificios/templo_n2.webp",
+   "widthPx": 162,
+   "heightPx": 162,
+   "calidad": "medio",
+   "bytes": 15070
+  },
+  {
+   "id": "refugio_templo_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 93.3,
+   "worldH": 82.37,
+   "file": "refugio/hd/edificios/templo_n3.webp",
+   "widthPx": 350,
+   "heightPx": 309,
+   "calidad": "hd",
+   "bytes": 43566
+  },
+  {
+   "id": "refugio_templo_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 93.3,
+   "worldH": 82.37,
+   "file": "refugio/medio/edificios/templo_n3.webp",
+   "widthPx": 175,
+   "heightPx": 154,
+   "calidad": "medio",
+   "bytes": 13770
+  },
+  {
+   "id": "refugio_templo_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 95.65,
+   "worldH": 96.2,
+   "file": "refugio/hd/edificios/templo_n4.webp",
+   "widthPx": 344,
+   "heightPx": 346,
+   "calidad": "hd",
+   "bytes": 50392
+  },
+  {
+   "id": "refugio_templo_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 95.65,
+   "worldH": 96.2,
+   "file": "refugio/medio/edificios/templo_n4.webp",
+   "widthPx": 172,
+   "heightPx": 173,
+   "calidad": "medio",
+   "bytes": 15682
+  },
+  {
+   "id": "refugio_templo_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 81.27,
+   "worldH": 99,
+   "file": "refugio/hd/edificios/templo_n5.webp",
+   "widthPx": 330,
+   "heightPx": 402,
+   "calidad": "hd",
+   "bytes": 52518
+  },
+  {
+   "id": "refugio_templo_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "templo",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 303,
+   "y": 166,
+   "worldW": 81.27,
+   "worldH": 99,
+   "file": "refugio/medio/edificios/templo_n5.webp",
+   "widthPx": 165,
+   "heightPx": 201,
+   "calidad": "medio",
+   "bytes": 16512
+  },
+  {
+   "id": "refugio_mando_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 121.84,
+   "worldH": 105.77,
+   "file": "refugio/hd/edificios/mando_n1.webp",
+   "widthPx": 432,
+   "heightPx": 375,
+   "calidad": "hd",
+   "bytes": 81318
+  },
+  {
+   "id": "refugio_mando_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 121.84,
+   "worldH": 105.77,
+   "file": "refugio/medio/edificios/mando_n1.webp",
+   "widthPx": 216,
+   "heightPx": 187,
+   "calidad": "medio",
+   "bytes": 25596
+  },
+  {
+   "id": "refugio_mando_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 133.1,
+   "worldH": 108.58,
+   "file": "refugio/hd/edificios/mando_n2.webp",
+   "widthPx": 445,
+   "heightPx": 363,
+   "calidad": "hd",
+   "bytes": 73454
+  },
+  {
+   "id": "refugio_mando_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 133.1,
+   "worldH": 108.58,
+   "file": "refugio/medio/edificios/mando_n2.webp",
+   "widthPx": 222,
+   "heightPx": 181,
+   "calidad": "medio",
+   "bytes": 22682
+  },
+  {
+   "id": "refugio_mando_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 135.05,
+   "worldH": 111.38,
+   "file": "refugio/hd/edificios/mando_n3.webp",
+   "widthPx": 468,
+   "heightPx": 386,
+   "calidad": "hd",
+   "bytes": 82020
+  },
+  {
+   "id": "refugio_mando_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 135.05,
+   "worldH": 111.38,
+   "file": "refugio/medio/edificios/mando_n3.webp",
+   "widthPx": 234,
+   "heightPx": 193,
+   "calidad": "medio",
+   "bytes": 25338
+  },
+  {
+   "id": "refugio_mando_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 127.52,
+   "worldH": 114.19,
+   "file": "refugio/hd/edificios/mando_n4.webp",
+   "widthPx": 440,
+   "heightPx": 394,
+   "calidad": "hd",
+   "bytes": 74896
+  },
+  {
+   "id": "refugio_mando_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 127.52,
+   "worldH": 114.19,
+   "file": "refugio/medio/edificios/mando_n4.webp",
+   "widthPx": 220,
+   "heightPx": 197,
+   "calidad": "medio",
+   "bytes": 22930
+  },
+  {
+   "id": "refugio_mando_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 123.01,
+   "worldH": 117,
+   "file": "refugio/hd/edificios/mando_n5.webp",
+   "widthPx": 430,
+   "heightPx": 409,
+   "calidad": "hd",
+   "bytes": 81928
+  },
+  {
+   "id": "refugio_mando_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mando",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 180,
+   "y": 236,
+   "worldW": 123.01,
+   "worldH": 117,
+   "file": "refugio/medio/edificios/mando_n5.webp",
+   "widthPx": 215,
+   "heightPx": 204,
+   "calidad": "medio",
+   "bytes": 25128
+  },
+  {
+   "id": "refugio_cuartel_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 102.01,
+   "worldH": 75.94,
+   "file": "refugio/hd/edificios/cuartel_n1.webp",
+   "widthPx": 403,
+   "heightPx": 300,
+   "calidad": "hd",
+   "bytes": 64556
+  },
+  {
+   "id": "refugio_cuartel_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 102.01,
+   "worldH": 75.94,
+   "file": "refugio/medio/edificios/cuartel_n1.webp",
+   "widthPx": 201,
+   "heightPx": 150,
+   "calidad": "medio",
+   "bytes": 20276
+  },
+  {
+   "id": "refugio_cuartel_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 108.21,
+   "worldH": 77.95,
+   "file": "refugio/hd/edificios/cuartel_n2.webp",
+   "widthPx": 397,
+   "heightPx": 286,
+   "calidad": "hd",
+   "bytes": 58740
+  },
+  {
+   "id": "refugio_cuartel_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 108.21,
+   "worldH": 77.95,
+   "file": "refugio/medio/edificios/cuartel_n2.webp",
+   "widthPx": 198,
+   "heightPx": 143,
+   "calidad": "medio",
+   "bytes": 18018
+  },
+  {
+   "id": "refugio_cuartel_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 108.72,
+   "worldH": 79.97,
+   "file": "refugio/hd/edificios/cuartel_n3.webp",
+   "widthPx": 397,
+   "heightPx": 292,
+   "calidad": "hd",
+   "bytes": 58366
+  },
+  {
+   "id": "refugio_cuartel_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 108.72,
+   "worldH": 79.97,
+   "file": "refugio/medio/edificios/cuartel_n3.webp",
+   "widthPx": 198,
+   "heightPx": 146,
+   "calidad": "medio",
+   "bytes": 17886
+  },
+  {
+   "id": "refugio_cuartel_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 118.19,
+   "worldH": 81.98,
+   "file": "refugio/hd/edificios/cuartel_n4.webp",
+   "widthPx": 395,
+   "heightPx": 274,
+   "calidad": "hd",
+   "bytes": 54858
+  },
+  {
+   "id": "refugio_cuartel_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 118.19,
+   "worldH": 81.98,
+   "file": "refugio/medio/edificios/cuartel_n4.webp",
+   "widthPx": 197,
+   "heightPx": 137,
+   "calidad": "medio",
+   "bytes": 16792
+  },
+  {
+   "id": "refugio_cuartel_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 112.38,
+   "worldH": 84,
+   "file": "refugio/hd/edificios/cuartel_n5.webp",
+   "widthPx": 396,
+   "heightPx": 296,
+   "calidad": "hd",
+   "bytes": 61440
+  },
+  {
+   "id": "refugio_cuartel_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "cuartel",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 70,
+   "y": 312,
+   "worldW": 112.38,
+   "worldH": 84,
+   "file": "refugio/medio/edificios/cuartel_n5.webp",
+   "widthPx": 198,
+   "heightPx": 148,
+   "calidad": "medio",
+   "bytes": 18698
+  },
+  {
+   "id": "refugio_forja_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 94.18,
+   "worldH": 90.4,
+   "file": "refugio/hd/edificios/forja_n1.webp",
+   "widthPx": 399,
+   "heightPx": 383,
+   "calidad": "hd",
+   "bytes": 70306
+  },
+  {
+   "id": "refugio_forja_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 94.18,
+   "worldH": 90.4,
+   "file": "refugio/medio/edificios/forja_n1.webp",
+   "widthPx": 199,
+   "heightPx": 191,
+   "calidad": "medio",
+   "bytes": 21702
+  },
+  {
+   "id": "refugio_forja_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 98.9,
+   "worldH": 92.8,
+   "file": "refugio/hd/edificios/forja_n2.webp",
+   "widthPx": 389,
+   "heightPx": 365,
+   "calidad": "hd",
+   "bytes": 58450
+  },
+  {
+   "id": "refugio_forja_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 98.9,
+   "worldH": 92.8,
+   "file": "refugio/medio/edificios/forja_n2.webp",
+   "widthPx": 194,
+   "heightPx": 182,
+   "calidad": "medio",
+   "bytes": 19080
+  },
+  {
+   "id": "refugio_forja_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 99.66,
+   "worldH": 95.2,
+   "file": "refugio/hd/edificios/forja_n3.webp",
+   "widthPx": 380,
+   "heightPx": 363,
+   "calidad": "hd",
+   "bytes": 55236
+  },
+  {
+   "id": "refugio_forja_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 99.66,
+   "worldH": 95.2,
+   "file": "refugio/medio/edificios/forja_n3.webp",
+   "widthPx": 190,
+   "heightPx": 181,
+   "calidad": "medio",
+   "bytes": 18028
+  },
+  {
+   "id": "refugio_forja_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 111.54,
+   "worldH": 97.6,
+   "file": "refugio/hd/edificios/forja_n4.webp",
+   "widthPx": 408,
+   "heightPx": 357,
+   "calidad": "hd",
+   "bytes": 57306
+  },
+  {
+   "id": "refugio_forja_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 111.54,
+   "worldH": 97.6,
+   "file": "refugio/medio/edificios/forja_n4.webp",
+   "widthPx": 204,
+   "heightPx": 178,
+   "calidad": "medio",
+   "bytes": 18314
+  },
+  {
+   "id": "refugio_forja_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 104.31,
+   "worldH": 100,
+   "file": "refugio/hd/edificios/forja_n5.webp",
+   "widthPx": 387,
+   "heightPx": 371,
+   "calidad": "hd",
+   "bytes": 62998
+  },
+  {
+   "id": "refugio_forja_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "forja",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 295,
+   "y": 312,
+   "worldW": 104.31,
+   "worldH": 100,
+   "file": "refugio/medio/edificios/forja_n5.webp",
+   "widthPx": 193,
+   "heightPx": 185,
+   "calidad": "medio",
+   "bytes": 19416
+  },
+  {
+   "id": "refugio_mercado_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 103.06,
+   "worldH": 74.26,
+   "file": "refugio/hd/edificios/mercado_n1.webp",
+   "widthPx": 408,
+   "heightPx": 294,
+   "calidad": "hd",
+   "bytes": 63962
+  },
+  {
+   "id": "refugio_mercado_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 103.06,
+   "worldH": 74.26,
+   "file": "refugio/medio/edificios/mercado_n1.webp",
+   "widthPx": 204,
+   "heightPx": 147,
+   "calidad": "medio",
+   "bytes": 20092
+  },
+  {
+   "id": "refugio_mercado_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 103.29,
+   "worldH": 80.74,
+   "file": "refugio/hd/edificios/mercado_n2.webp",
+   "widthPx": 403,
+   "heightPx": 315,
+   "calidad": "hd",
+   "bytes": 62684
+  },
+  {
+   "id": "refugio_mercado_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 103.29,
+   "worldH": 80.74,
+   "file": "refugio/medio/edificios/mercado_n2.webp",
+   "widthPx": 201,
+   "heightPx": 157,
+   "calidad": "medio",
+   "bytes": 19366
+  },
+  {
+   "id": "refugio_mercado_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 108.53,
+   "worldH": 79.33,
+   "file": "refugio/hd/edificios/mercado_n3.webp",
+   "widthPx": 420,
+   "heightPx": 307,
+   "calidad": "hd",
+   "bytes": 63196
+  },
+  {
+   "id": "refugio_mercado_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 108.53,
+   "worldH": 79.33,
+   "file": "refugio/medio/edificios/mercado_n3.webp",
+   "widthPx": 210,
+   "heightPx": 153,
+   "calidad": "medio",
+   "bytes": 19424
+  },
+  {
+   "id": "refugio_mercado_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 111.26,
+   "worldH": 81.8,
+   "file": "refugio/hd/edificios/mercado_n4.webp",
+   "widthPx": 389,
+   "heightPx": 286,
+   "calidad": "hd",
+   "bytes": 56382
+  },
+  {
+   "id": "refugio_mercado_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 111.26,
+   "worldH": 81.8,
+   "file": "refugio/medio/edificios/mercado_n4.webp",
+   "widthPx": 194,
+   "heightPx": 143,
+   "calidad": "medio",
+   "bytes": 17136
+  },
+  {
+   "id": "refugio_mercado_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 111.11,
+   "worldH": 87,
+   "file": "refugio/hd/edificios/mercado_n5.webp",
+   "widthPx": 401,
+   "heightPx": 314,
+   "calidad": "hd",
+   "bytes": 66988
+  },
+  {
+   "id": "refugio_mercado_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "mercado",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 59,
+   "y": 404,
+   "worldW": 111.11,
+   "worldH": 87,
+   "file": "refugio/medio/edificios/mercado_n5.webp",
+   "widthPx": 200,
+   "heightPx": 157,
+   "calidad": "medio",
+   "bytes": 20576
+  },
+  {
+   "id": "refugio_taberna_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 86.9,
+   "worldH": 78.65,
+   "file": "refugio/hd/edificios/taberna_n1.webp",
+   "widthPx": 400,
+   "heightPx": 362,
+   "calidad": "hd",
+   "bytes": 69960
+  },
+  {
+   "id": "refugio_taberna_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 86.9,
+   "worldH": 78.65,
+   "file": "refugio/medio/edificios/taberna_n1.webp",
+   "widthPx": 200,
+   "heightPx": 181,
+   "calidad": "medio",
+   "bytes": 21484
+  },
+  {
+   "id": "refugio_taberna_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 81.77,
+   "worldH": 80.74,
+   "file": "refugio/hd/edificios/taberna_n2.webp",
+   "widthPx": 395,
+   "heightPx": 390,
+   "calidad": "hd",
+   "bytes": 66890
+  },
+  {
+   "id": "refugio_taberna_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 81.77,
+   "worldH": 80.74,
+   "file": "refugio/medio/edificios/taberna_n2.webp",
+   "widthPx": 197,
+   "heightPx": 195,
+   "calidad": "medio",
+   "bytes": 21178
+  },
+  {
+   "id": "refugio_taberna_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 93.64,
+   "worldH": 82.82,
+   "file": "refugio/hd/edificios/taberna_n3.webp",
+   "widthPx": 381,
+   "heightPx": 337,
+   "calidad": "hd",
+   "bytes": 65722
+  },
+  {
+   "id": "refugio_taberna_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 93.64,
+   "worldH": 82.82,
+   "file": "refugio/medio/edificios/taberna_n3.webp",
+   "widthPx": 190,
+   "heightPx": 168,
+   "calidad": "medio",
+   "bytes": 20290
+  },
+  {
+   "id": "refugio_taberna_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 89.58,
+   "worldH": 84.91,
+   "file": "refugio/hd/edificios/taberna_n4.webp",
+   "widthPx": 384,
+   "heightPx": 364,
+   "calidad": "hd",
+   "bytes": 62226
+  },
+  {
+   "id": "refugio_taberna_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 89.58,
+   "worldH": 84.91,
+   "file": "refugio/medio/edificios/taberna_n4.webp",
+   "widthPx": 192,
+   "heightPx": 182,
+   "calidad": "medio",
+   "bytes": 19498
+  },
+  {
+   "id": "refugio_taberna_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 97.25,
+   "worldH": 87,
+   "file": "refugio/hd/edificios/taberna_n5.webp",
+   "widthPx": 389,
+   "heightPx": 348,
+   "calidad": "hd",
+   "bytes": 69488
+  },
+  {
+   "id": "refugio_taberna_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "taberna",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 291,
+   "y": 404,
+   "worldW": 97.25,
+   "worldH": 87,
+   "file": "refugio/medio/edificios/taberna_n5.webp",
+   "widthPx": 194,
+   "heightPx": 174,
+   "calidad": "medio",
+   "bytes": 21316
+  },
+  {
+   "id": "refugio_establos_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 115.35,
+   "worldH": 81.36,
+   "file": "refugio/hd/edificios/establos_n1.webp",
+   "widthPx": 414,
+   "heightPx": 292,
+   "calidad": "hd",
+   "bytes": 62968
+  },
+  {
+   "id": "refugio_establos_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 115.35,
+   "worldH": 81.36,
+   "file": "refugio/medio/edificios/establos_n1.webp",
+   "widthPx": 207,
+   "heightPx": 146,
+   "calidad": "medio",
+   "bytes": 19976
+  },
+  {
+   "id": "refugio_establos_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 103.87,
+   "worldH": 83.52,
+   "file": "refugio/hd/edificios/establos_n2.webp",
+   "widthPx": 393,
+   "heightPx": 316,
+   "calidad": "hd",
+   "bytes": 60882
+  },
+  {
+   "id": "refugio_establos_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 103.87,
+   "worldH": 83.52,
+   "file": "refugio/medio/edificios/establos_n2.webp",
+   "widthPx": 196,
+   "heightPx": 158,
+   "calidad": "medio",
+   "bytes": 18570
+  },
+  {
+   "id": "refugio_establos_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 104.84,
+   "worldH": 85.68,
+   "file": "refugio/hd/edificios/establos_n3.webp",
+   "widthPx": 383,
+   "heightPx": 313,
+   "calidad": "hd",
+   "bytes": 56712
+  },
+  {
+   "id": "refugio_establos_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 104.84,
+   "worldH": 85.68,
+   "file": "refugio/medio/edificios/establos_n3.webp",
+   "widthPx": 191,
+   "heightPx": 156,
+   "calidad": "medio",
+   "bytes": 17812
+  },
+  {
+   "id": "refugio_establos_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 124.24,
+   "worldH": 87.84,
+   "file": "refugio/hd/edificios/establos_n4.webp",
+   "widthPx": 413,
+   "heightPx": 292,
+   "calidad": "hd",
+   "bytes": 58192
+  },
+  {
+   "id": "refugio_establos_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 124.24,
+   "worldH": 87.84,
+   "file": "refugio/medio/edificios/establos_n4.webp",
+   "widthPx": 206,
+   "heightPx": 146,
+   "calidad": "medio",
+   "bytes": 17704
+  },
+  {
+   "id": "refugio_establos_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 110.12,
+   "worldH": 90,
+   "file": "refugio/hd/edificios/establos_n5.webp",
+   "widthPx": 405,
+   "heightPx": 331,
+   "calidad": "hd",
+   "bytes": 68718
+  },
+  {
+   "id": "refugio_establos_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "establos",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 78,
+   "y": 514,
+   "worldW": 110.12,
+   "worldH": 90,
+   "file": "refugio/medio/edificios/establos_n5.webp",
+   "widthPx": 202,
+   "heightPx": 165,
+   "calidad": "medio",
+   "bytes": 21094
+  },
+  {
+   "id": "refugio_trofeos_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 99.42,
+   "worldH": 84.07,
+   "file": "refugio/hd/edificios/trofeos_n1.webp",
+   "widthPx": 408,
+   "heightPx": 345,
+   "calidad": "hd",
+   "bytes": 70244
+  },
+  {
+   "id": "refugio_trofeos_n1",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 1,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 99.42,
+   "worldH": 84.07,
+   "file": "refugio/medio/edificios/trofeos_n1.webp",
+   "widthPx": 204,
+   "heightPx": 172,
+   "calidad": "medio",
+   "bytes": 22248
+  },
+  {
+   "id": "refugio_trofeos_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 99.16,
+   "worldH": 86.3,
+   "file": "refugio/hd/edificios/trofeos_n2.webp",
+   "widthPx": 401,
+   "heightPx": 349,
+   "calidad": "hd",
+   "bytes": 72650
+  },
+  {
+   "id": "refugio_trofeos_n2",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 2,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 99.16,
+   "worldH": 86.3,
+   "file": "refugio/medio/edificios/trofeos_n2.webp",
+   "widthPx": 200,
+   "heightPx": 174,
+   "calidad": "medio",
+   "bytes": 22210
+  },
+  {
+   "id": "refugio_trofeos_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 107.78,
+   "worldH": 88.54,
+   "file": "refugio/hd/edificios/trofeos_n3.webp",
+   "widthPx": 420,
+   "heightPx": 345,
+   "calidad": "hd",
+   "bytes": 69938
+  },
+  {
+   "id": "refugio_trofeos_n3",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 3,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 107.78,
+   "worldH": 88.54,
+   "file": "refugio/medio/edificios/trofeos_n3.webp",
+   "widthPx": 210,
+   "heightPx": 172,
+   "calidad": "medio",
+   "bytes": 22080
+  },
+  {
+   "id": "refugio_trofeos_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 105.72,
+   "worldH": 90.77,
+   "file": "refugio/hd/edificios/trofeos_n4.webp",
+   "widthPx": 396,
+   "heightPx": 340,
+   "calidad": "hd",
+   "bytes": 64852
+  },
+  {
+   "id": "refugio_trofeos_n4",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 4,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 105.72,
+   "worldH": 90.77,
+   "file": "refugio/medio/edificios/trofeos_n4.webp",
+   "widthPx": 198,
+   "heightPx": 170,
+   "calidad": "medio",
+   "bytes": 20148
+  },
+  {
+   "id": "refugio_trofeos_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 97.37,
+   "worldH": 93,
+   "file": "refugio/hd/edificios/trofeos_n5.webp",
+   "widthPx": 401,
+   "heightPx": 383,
+   "calidad": "hd",
+   "bytes": 76452
+  },
+  {
+   "id": "refugio_trofeos_n5",
+   "tipo": "edificio",
+   "layer": "edificios",
+   "sitio": "trofeos",
+   "nivel": 5,
+   "anchorX": 0.5,
+   "anchorY": 1,
+   "x": 286,
+   "y": 514,
+   "worldW": 97.37,
+   "worldH": 93,
+   "file": "refugio/medio/edificios/trofeos_n5.webp",
+   "widthPx": 200,
+   "heightPx": 191,
+   "calidad": "medio",
+   "bytes": 23630
+  }
+ ]
+}
