@@ -7,12 +7,13 @@
     "wings": "inculpador",
     "lantern": "lantern",
     "mara": "mara",
-    "scout": "mara"
+    "scout": "mara",
+    "fulminators": "fulminator",
+    "retributors": "retributor",
+    "drakes": "dracotormenta"
   },
   "aliadosSinIdDeJuego": [
-    "vigilor",
-    "fulminator",
-    "dracotormenta"
+    "vigilor"
   ],
   "enemigos": {
     "whistler": {
@@ -22,9 +23,9 @@
       "origen": "ARTE-01 (ChatGPT): diseño y animaciones aprobados por Ramon el 22/12"
     },
     "piper": {
-      "arte": null,
-      "reserva": "hoja del juego (src/art/foes.ts)",
-      "nota": "R06-A (ChatGPT, 21/12): mientras llegan orcos y grots se usa la hoja de reserva del juego, no los skaven"
+      "arte": "whistler",
+      "provisional": true,
+      "nota": "Comparte hoja con whistler (BLOQUES_2_A_5.md)"
     },
     "hopper": {
       "arte": "hopper",
@@ -79,14 +80,24 @@
       "origen": "ARTE-01 (ChatGPT): diseño y animaciones aprobados por Ramon el 22/12",
       "sustituye": "senor_ceniza (G09), descartado por Ramon al elegir el diseño B"
     },
-    "tusk": null,
+    "tusk": {
+      "arte": "tusk",
+      "provisional": true,
+      "nombre": "Caudillo orco",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
+    },
     "drummer": {
       "arte": "drummer",
       "provisional": true,
       "nombre": "Tamborilero orco",
       "origen": "Gemini (22/12), sustituir por ChatGPT"
     },
-    "giant": null,
+    "giant": {
+      "arte": "giant",
+      "provisional": true,
+      "nombre": "Gigante del Peaje",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
+    },
     "wisp": {
       "arte": "wisp",
       "provisional": true,
@@ -99,7 +110,12 @@
       "nombre": "Sombra",
       "origen": "Gemini (22/12), sustituir por ChatGPT"
     },
-    "veil": null,
+    "veil": {
+      "arte": "veil",
+      "provisional": true,
+      "nombre": "Dama del Velo",
+      "origen": "Gemini (22/12), sustituir por ChatGPT"
+    },
     "bell": {
       "arte": "bell",
       "provisional": true,
@@ -110,11 +126,11 @@
   },
   "lugares": {
     "base": "refugio/",
-    "town": "lugares/town/ (llegada, mapa_mini, puntos.json)",
+    "town": "lugares/town/ (llegada, mapa_mini, puntos.json) + combate/fondos/town",
     "forest": "combate/fondos/forest + lugares/forest/llegada",
     "bridge": "combate/fondos/bridge + lugares/bridge/llegada",
     "mine": "combate/fondos/mine + lugares/mine/ (llegada, forja_hachas)",
-    "ruin": "lugares/ruin/ (llegada, sello, sello_roto); sin combate",
+    "ruin": "lugares/ruin/ (llegada, sello, sello_roto) + combate/fondos/ruin",
     "fort": "combate/fondos/fort + lugares/fort/ (llegada, victoria)"
   },
   "refugio": {
@@ -134,6 +150,9 @@
     ]
   },
   "aliadosProvisionales": [
-    "lantern"
+    "lantern",
+    "retributor",
+    "fulminator",
+    "dracotormenta"
   ]
 }

@@ -1,0 +1,98 @@
+{
+ "nota": "Propuesta medida sobre el fondo de G05. Dibujar de menor a mayor y. Mismas unidades que zonas.json.",
+ "viewBox": [
+  360,
+  684
+ ],
+ "piezas": [
+  {
+   "id": "walls",
+   "archivo": "refugio/{calidad}/edificios/walls.webp",
+   "x": 74,
+   "y": 518,
+   "w": 112,
+   "h": 88.1
+  },
+  {
+   "id": "archive",
+   "archivo": "refugio/{calidad}/edificios/archive.webp",
+   "x": 303,
+   "y": 520,
+   "w": 88,
+   "h": 89.5
+  },
+  {
+   "id": "post",
+   "archivo": "refugio/{calidad}/edificios/post.webp",
+   "x": 180,
+   "y": 350,
+   "w": 82,
+   "h": 76.4
+  },
+  {
+   "id": "research",
+   "archivo": "refugio/{calidad}/edificios/research.webp",
+   "x": 293,
+   "y": 416,
+   "w": 92,
+   "h": 79.3
+  },
+  {
+   "id": "camp",
+   "archivo": "refugio/{calidad}/campamento/tiendas.webp",
+   "x": 103,
+   "y": 441,
+   "w": 62,
+   "h": 39.6
+  },
+  {
+   "id": "banner",
+   "archivo": "refugio/{calidad}/campamento/estandarte.webp",
+   "x": 139,
+   "y": 446,
+   "w": 22,
+   "h": 47.3
+  },
+  {
+   "id": "fire",
+   "archivo": "refugio/{calidad}/campamento/hoguera_encendida.webp",
+   "x": 232,
+   "y": 492,
+   "w": 52,
+   "h": 44.3,
+   "apagada": "refugio/{calidad}/campamento/hoguera_apagada.webp"
+  },
+  {
+   "id": "mercader",
+   "archivo": "refugio/{calidad}/gente/mercader.webp",
+   "x": 122,
+   "y": 402,
+   "w": 23.4,
+   "h": 33.0
+  },
+  {
+   "id": "sacerdotisa",
+   "archivo": "refugio/{calidad}/gente/sacerdotisa.webp",
+   "x": 262,
+   "y": 212,
+   "w": 12.3,
+   "h": 31.0
+  },
+  {
+   "id": "herrero",
+   "archivo": "refugio/{calidad}/gente/herrero.webp",
+   "x": 243,
+   "y": 326,
+   "w": 20.8,
+   "h": 32.0
+  },
+  {
+   "id": "albanil",
+   "archivo": "refugio/{calidad}/gente/albanil.webp",
+   "x": 142,
+   "y": 505,
+   "w": 22.1,
+   "h": 32.0
+  }
+ ]
+}
